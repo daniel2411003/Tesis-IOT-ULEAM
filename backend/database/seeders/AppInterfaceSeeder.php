@@ -1,0 +1,173 @@
+<?php
+
+namespace Database\Seeders;
+
+use App\Models\AppInterface;
+use Illuminate\Database\Seeder;
+
+class AppInterfaceSeeder extends Seeder
+{
+    public function run(): void
+    {
+        $interfaces = [
+            [
+                'name' => 'Dashboard General',
+                'name_es' => 'Dashboard General',
+                'name_en' => 'General Dashboard',
+                'path' => '/admin',
+                'path_es' => '/es/admin',
+                'path_en' => '/en/admin',
+                'description' => 'Panel principal de resumen y estadísticas del sistema IoT.',
+                'allowed_roles' => [1, 2, 3, 4, 5, 6, 7],
+                'min_level' => 1,
+            ],
+            [
+                'name' => 'Monitor en Vivo',
+                'name_es' => 'Monitor en Vivo',
+                'name_en' => 'Live Monitor',
+                'path' => '/admin/telemetria',
+                'path_es' => '/es/admin/telemetria',
+                'path_en' => '/en/admin/telemetria',
+                'description' => 'Visualización en tiempo real de lecturas y telemetría.',
+                'allowed_roles' => [1, 2, 3, 6],
+                'min_level' => 1,
+            ],
+            [
+                'name' => 'Gestionar Nodos',
+                'name_es' => 'Gestionar Nodos',
+                'name_en' => 'Manage Nodes',
+                'path' => '/admin/nodos',
+                'path_es' => '/es/admin/nodos',
+                'path_en' => '/en/admin/nodos',
+                'description' => 'Registro, edición y configuración de nodos IoT.',
+                'allowed_roles' => [1, 2],
+                'min_level' => 1,
+            ],
+            [
+                'name' => 'Gestionar Sensores',
+                'name_es' => 'Gestionar Sensores',
+                'name_en' => 'Manage Sensors',
+                'path' => '/admin/sensores',
+                'path_es' => '/es/admin/sensores',
+                'path_en' => '/en/admin/sensores',
+                'description' => 'Administración de sensores y vinculación con nodos.',
+                'allowed_roles' => [1, 2],
+                'min_level' => 1,
+            ],
+            [
+                'name' => 'Métricas / Unidades',
+                'name_es' => 'Métricas / Unidades',
+                'name_en' => 'Metrics / Units',
+                'path' => '/admin/metricas',
+                'path_es' => '/es/admin/metricas',
+                'path_en' => '/en/admin/metricas',
+                'description' => 'Configuración de métricas, unidades y fórmulas de conversión.',
+                'allowed_roles' => [1, 2],
+                'min_level' => 1,
+            ],
+            [
+                'name' => 'Categorías de Nodos',
+                'name_es' => 'Categorías de Nodos',
+                'name_en' => 'Node Categories',
+                'path' => '/admin/categorias',
+                'path_es' => '/es/admin/categorias',
+                'path_en' => '/en/admin/categorias',
+                'description' => 'Gestión de categorías para agrupar nodos.',
+                'allowed_roles' => [1, 2],
+                'min_level' => 1,
+            ],
+            [
+                'name' => 'Plantillas KPI',
+                'name_es' => 'Plantillas KPI',
+                'name_en' => 'KPI Templates',
+                'path' => '/admin/plantillas',
+                'path_es' => '/es/admin/plantillas',
+                'path_en' => '/en/admin/plantillas',
+                'description' => 'Diseño y gestión de plantillas visuales para tarjetas KPI.',
+                'allowed_roles' => [1, 2],
+                'min_level' => 1,
+            ],
+            [
+                'name' => 'Ubicaciones',
+                'name_es' => 'Ubicaciones',
+                'name_en' => 'Locations',
+                'path' => '/admin/ubicaciones',
+                'path_es' => '/es/admin/ubicaciones',
+                'path_en' => '/en/admin/ubicaciones',
+                'description' => 'Gestión de ubicaciones geográficas y coordenadas.',
+                'allowed_roles' => [1, 2],
+                'min_level' => 1,
+            ],
+            [
+                'name' => 'Gestión de Usuarios',
+                'name_es' => 'Gestión de Usuarios',
+                'name_en' => 'User Management',
+                'path' => '/admin/usuarios',
+                'path_es' => '/es/admin/usuarios',
+                'path_en' => '/en/admin/usuarios',
+                'description' => 'Administración de usuarios, credenciales y roles.',
+                'allowed_roles' => [1],
+                'min_level' => 1,
+            ],
+            [
+                'name' => 'Gestión de Roles',
+                'name_es' => 'Gestión de Roles',
+                'name_en' => 'Role Management',
+                'path' => '/admin/roles',
+                'path_es' => '/es/admin/roles',
+                'path_en' => '/en/admin/roles',
+                'description' => 'Creación y edición de roles del sistema.',
+                'allowed_roles' => [1],
+                'min_level' => 1,
+            ],
+            [
+                'name' => 'Gestión de Permisos',
+                'name_es' => 'Gestión de Permisos',
+                'name_en' => 'Permission Management',
+                'path' => '/admin/interfaces',
+                'path_es' => '/es/admin/interfaces',
+                'path_en' => '/en/admin/interfaces',
+                'description' => 'Control de acceso por rol a cada interfaz administrativa.',
+                'allowed_roles' => [1],
+                'min_level' => 1,
+            ],
+            [
+                'name' => 'Noticias',
+                'name_es' => 'Noticias',
+                'name_en' => 'News',
+                'path' => '/admin/noticias',
+                'path_es' => '/es/admin/noticias',
+                'path_en' => '/en/admin/noticias',
+                'description' => 'Publicación y gestión de noticias.',
+                'allowed_roles' => [1, 2, 4],
+                'min_level' => 1,
+            ],
+            [
+                'name' => 'Artículos',
+                'name_es' => 'Artículos',
+                'name_en' => 'Articles',
+                'path' => '/admin/articulos',
+                'path_es' => '/es/admin/articulos',
+                'path_en' => '/en/admin/articulos',
+                'description' => 'Publicación y gestión de artículos.',
+                'allowed_roles' => [1, 2, 5],
+                'min_level' => 1,
+            ],
+            [
+                'name' => 'Notificaciones',
+                'name_es' => 'Notificaciones',
+                'name_en' => 'Notifications',
+                'path' => '/admin/notificaciones',
+                'path_es' => '/es/admin/notificaciones',
+                'path_en' => '/en/admin/notificaciones',
+                'description' => 'Centro de alertas y notificaciones del sistema.',
+                'allowed_roles' => [1, 2, 3, 4, 5, 6, 7],
+                'min_level' => 1,
+            ],
+        ];
+
+        foreach ($interfaces as $item) {
+            AppInterface::updateOrCreate(['path' => $item['path']], $item);
+        }
+    }
+}

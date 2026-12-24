@@ -1,0 +1,502 @@
+/* CSS for the IoT Infinite Icons Ticker */
+
+.iot-ticker-section {
+  padding: 1.8rem 0;
+  background-color: #ffffff;
+  border-top: 1px solid #f1f5f9;
+  text-align: center;
+  overflow: hidden;
+}
+
+.iot-ticker-section-title {
+  font-family: 'Outfit', 'Inter', sans-serif;
+  font-size: 0.8rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  color: #64748b;
+  letter-spacing: 0.15em;
+  margin-bottom: 1rem;
+}
+
+.iot-ticker-container {
+  width: 100%;
+  overflow-x: auto;
+  scrollbar-width: none; /* Firefox */
+  position: relative;
+  display: flex;
+  align-items: center;
+  padding: 1rem 0;
+  /* Smooth fading gradient at both edges */
+  mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+  -webkit-mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+  cursor: grab;
+  scroll-behavior: auto;
+}
+
+.iot-ticker-container::-webkit-scrollbar {
+  display: none; /* Safari and Chrome */
+}
+
+.iot-ticker-container:active {
+  cursor: grabbing;
+}
+
+.iot-ticker-track {
+  display: flex;
+  gap: 5rem;
+  width: max-content;
+}
+
+.iot-ticker-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background: transparent;
+  border: none;
+  padding: 0.5rem 0;
+  transition: all 0.3s ease;
+  user-select: none;
+}
+
+.iot-ticker-item:hover {
+  transform: translateY(-4px);
+}
+
+.ticker-svg {
+  width: 52px;
+  height: 52px;
+  color: #2563eb;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  transition: all 0.3s ease;
+}
+
+.iot-ticker-item:hover .ticker-svg {
+  color: #1d4ed8;
+  animation: pulse 1s infinite alternate;
+}
+
+.iot-ticker-label {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: #334155;
+  white-space: nowrap;
+  transition: color 0.3s ease;
+}
+
+.iot-ticker-item:hover .iot-ticker-label {
+  color: #1e293b;
+}
+
+
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+  }
+  100% {
+    transform: scale(1.1);
+  }
+}
+
+/* ── EDIT TICKER BUTTON & SECTION HEADER ── */
+.iot-ticker-header-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 2rem;
+}
+
+.btn-edit-ticker {
+  background: rgba(37, 99, 235, 0.12);
+  border: 1px solid rgba(37, 99, 235, 0.35);
+  color: #2563eb;
+  border-radius: 8px;
+  padding: 5px 12px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: all 0.2s ease;
+}
+
+.btn-edit-ticker:hover {
+  background: #2563eb;
+  color: #ffffff;
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
+}
+
+/* ── MODAL DE EDICIÓN DE CARRUSEL ── */
+.ticker-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.75);
+  backdrop-filter: blur(4px);
+  z-index: 99999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+}
+
+.ticker-modal {
+  background: #ffffff;
+  width: 100%;
+  max-width: 580px;
+  max-height: 90vh;
+  border-radius: 20px;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  animation: modalScaleIn 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes modalScaleIn {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+.ticker-modal-header {
+  padding: 1.25rem 1.5rem;
+  border-bottom: 1px solid #e2e8f0;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.ticker-modal-title {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: #0f172a;
+}
+
+.ticker-modal-subtitle {
+  margin: 4px 0 0 0;
+  font-size: 0.85rem;
+  color: #64748b;
+}
+
+.ticker-modal-close {
+  background: transparent;
+  border: none;
+  font-size: 1.25rem;
+  color: #94a3b8;
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: 8px;
+  transition: color 0.2s, background 0.2s;
+}
+
+.ticker-modal-close:hover {
+  color: #0f172a;
+  background: #f1f5f9;
+}
+
+.ticker-modal-body {
+  padding: 1.25rem 1.5rem;
+  overflow-y: auto;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* ── CARDS DE CADA ÍTEM DEL CARRUSEL ── */
+.ticker-item-card {
+  border: 1.5px solid #e2e8f0;
+  border-radius: 14px;
+  background: #f8fafc;
+  overflow: hidden;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.ticker-item-card:hover {
+  border-color: #cbd5e1;
+}
+
+.ticker-item-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.75rem 1rem;
+  background: #ffffff;
+  cursor: pointer;
+  user-select: none;
+}
+
+.ticker-item-card-header-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.ticker-reorder-btns {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.ticker-reorder-btn {
+  background: #f1f5f9;
+  border: 1px solid #e2e8f0;
+  color: #64748b;
+  width: 22px;
+  height: 18px;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.65rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.ticker-reorder-btn:hover:not(:disabled) {
+  background: #2563eb;
+  color: #ffffff;
+  border-color: #2563eb;
+}
+
+.ticker-reorder-btn:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.ticker-item-thumb {
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  object-fit: contain;
+  background: #f1f5f9;
+  border: 1px solid #e2e8f0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ticker-item-title-preview {
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.ticker-item-card-header-right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.ticker-caret-btn {
+  background: transparent;
+  border: none;
+  color: #64748b;
+  font-size: 0.9rem;
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: 6px;
+  transition: background 0.2s;
+}
+
+.ticker-caret-btn:hover {
+  background: #f1f5f9;
+  color: #0f172a;
+}
+
+.ticker-trash-btn {
+  background: #fee2e2;
+  border: 1px solid #fca5a5;
+  color: #ef4444;
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.ticker-trash-btn:hover {
+  background: #ef4444;
+  color: #ffffff;
+  border-color: #ef4444;
+}
+
+/* ── CONTENIDO EXPANDIDO DEL ÍTEM ── */
+.ticker-item-card-body {
+  padding: 0.85rem 1.1rem;
+  border-top: 1px solid #e2e8f0;
+  background: #ffffff;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.ticker-img-preview-container {
+  width: 52px;
+  height: 52px;
+  border-radius: 0 !important;
+  background: #f8fafc;
+  border: 1.5px dashed #cbd5e1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.ticker-img-preview-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.btn-upload-ticker-img {
+  background: #f1f5f9;
+  border: 1.5px solid #cbd5e1;
+  color: #334155;
+  border-radius: 0 !important;
+  width: 40px;
+  height: 40px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: all 0.2s ease;
+  padding: 0;
+}
+
+.btn-upload-ticker-img:hover {
+  background: #FF0000;
+  color: #ffffff;
+  border-color: #FF0000;
+}
+
+.ticker-field-group {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.ticker-field-label {
+  font-size: 0.8rem;
+  font-weight: 800;
+  color: #475569;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.ticker-char-count {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #94a3b8;
+}
+
+.ticker-field-input {
+  width: 100%;
+  padding: 7px 10px;
+  border-radius: 0 !important;
+  border: 1.5px solid #cbd5e1;
+  font-size: 0.88rem;
+  color: #0f172a;
+  outline: none;
+  box-sizing: border-box;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.ticker-field-input:focus {
+  border-color: #FF0000;
+  box-shadow: 0 0 0 3px rgba(255, 0, 0, 0.12);
+}
+
+.btn-add-ticker-item {
+  width: 100%;
+  background: #eff6ff;
+  border: 2px dashed #93c5fd;
+  color: #2563eb;
+  border-radius: 0 !important;
+  padding: 0.85rem;
+  font-size: 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: all 0.2s;
+  margin-top: 6px;
+}
+
+.btn-add-ticker-item:hover {
+  background: #dbeafe;
+  border-color: #2563eb;
+}
+
+/* ── MODAL FOOTER ── */
+.ticker-modal-footer {
+  padding: 1rem 1.5rem;
+  border-top: 1px solid #e2e8f0;
+  background: #f8fafc;
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+.btn-ticker-cancel {
+  background: #e2e8f0;
+  border: none;
+  color: #475569;
+  padding: 10px 20px;
+  border-radius: 0 !important;
+  font-weight: 700;
+  font-size: 0.88rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-ticker-cancel:hover {
+  background: #cbd5e1;
+  color: #0f172a;
+}
+
+.btn-ticker-save {
+  background: #FF0000;
+  border: none;
+  color: #ffffff;
+  padding: 10px 22px;
+  border-radius: 0 !important;
+  font-weight: 700;
+  font-size: 0.88rem;
+  cursor: pointer;
+  transition: background 0.2s, box-shadow 0.2s;
+}
+
+.btn-ticker-save:hover {
+  background: #d0182b;
+  box-shadow: 0 4px 12px rgba(255, 0, 0, 0.35);
+}
+
+/* ── STRICT ULEAM DIRECTIVES: ZERO BORDER RADIUS FOR TICKER MODAL ── */
+.ticker-modal,
+.ticker-modal *,
+.btn-edit-ticker,
+.ticker-item-card,
+.ticker-reorder-btn,
+.ticker-item-thumb,
+.ticker-trash-btn,
+.btn-add-ticker-item,
+.btn-ticker-cancel,
+.btn-ticker-save {
+  border-radius: 0 !important;
+}
+

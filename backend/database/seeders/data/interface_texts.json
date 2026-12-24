@@ -1,0 +1,1664 @@
+[
+    {
+        "interface_id": null,
+        "key": "home_hero_badge",
+        "text": "UNIVERSIDAD LAICA ELOY ALFARO DE MANABÍ (ULEAM)",
+        "text_en": "Universidad Laica Eloy Alfaro De Manabí"
+    },
+    {
+        "interface_id": null,
+        "key": "home_hero_title",
+        "text": "Ecosistema IoT de Internet de las Cosas.uleam",
+        "text_en": "IoT ecosystem of the Internet of Things.uleam"
+    },
+    {
+        "interface_id": null,
+        "key": "home_hero_desc",
+        "text": "Una plataforma diseñada para la automatización, monitorización de recursos y la investigación académica.",
+        "text_en": "Advanced sensor node network for monitoring air quality, water, and weather parameters."
+    },
+    {
+        "interface_id": null,
+        "key": "home_hero_btn_live",
+        "text": "Monitoreo en Vivo",
+        "text_en": "Explore Live Map"
+    },
+    {
+        "interface_id": null,
+        "key": "home_about_badge",
+        "text": "Smart Campus",
+        "text_en": "Smart Campus"
+    },
+    {
+        "interface_id": null,
+        "key": "home_about_title",
+        "text": "Sobre la Red IoT ULEAM 2",
+        "text_en": "About the ULEAM IoT Network 2"
+    },
+    {
+        "interface_id": null,
+        "key": "home_about_desc1",
+        "text": "La plataforma de monitoreo IoT es un proyecto interdisciplinario liderado por la Facultad de Ciencias Informáticas (FACCI) y la Dirección de Innovación Tecnológica & Telecomunicaciones (DIT).",
+        "text_en": "The IoT monitoring platform is an interdisciplinary project led by the Faculty of Computer Sciences (FACCI) and the Directorate of Technological Innovation & Telecommunications (DIT)."
+    },
+    {
+        "interface_id": null,
+        "key": "home_about_desc2",
+        "text": "El objetivo principal es proveer infraestructura tecnológica para la digitalización y el monitoreo ambiental del campus universitario.",
+        "text_en": "The main objective is to provide technological infrastructure for digitization and environmental monitoring of the university campus."
+    },
+    {
+        "interface_id": null,
+        "key": "home_bullet1",
+        "text": "Optimización del uso de energía y recursos hídricos.",
+        "text_en": "Optimization of energy and water resource usage."
+    },
+    {
+        "interface_id": null,
+        "key": "home_bullet2",
+        "text": "Almacenamiento de datos históricos para análisis científico.",
+        "text_en": "Historical data storage for scientific analysis."
+    },
+    {
+        "interface_id": null,
+        "key": "home_bullet3",
+        "text": "Despliegue de sensores de hardware y software abierto.",
+        "text_en": "Deployment of open hardware and software sensors."
+    },
+    {
+        "interface_id": null,
+        "key": "home_stat_title_1",
+        "text": "Sensores Desplegados",
+        "text_en": "Active Sensors"
+    },
+    {
+        "interface_id": null,
+        "key": "home_stat_desc_1",
+        "text": "Puntos de control registrando variables físicas continuamente.",
+        "text_en": "Control points continuously recording physical variables."
+    },
+    {
+        "interface_id": null,
+        "key": "home_stat_title_2",
+        "text": "Áreas Clave",
+        "text_en": "Key Areas"
+    },
+    {
+        "interface_id": null,
+        "key": "home_stat_desc_2",
+        "text": "Sectores estratégicos bajo supervisión automatizada.",
+        "text_en": "Strategic sectors under automated supervision."
+    },
+    {
+        "interface_id": null,
+        "key": "home_stat_num_3",
+        "text": "24\/7",
+        "text_en": "24\/7"
+    },
+    {
+        "interface_id": null,
+        "key": "home_stat_title_3",
+        "text": "Operatividad",
+        "text_en": "System Status"
+    },
+    {
+        "interface_id": null,
+        "key": "home_stat_desc_3",
+        "text": "Servidor centralizado recopilando tramas de telemetría constantemente.",
+        "text_en": "Centralized server constantly gathering telemetry frames."
+    },
+    {
+        "interface_id": null,
+        "key": "home_stat_num_4",
+        "text": "FACCI",
+        "text_en": "FACCI"
+    },
+    {
+        "interface_id": null,
+        "key": "home_stat_title_4",
+        "text": "Semillero Académico",
+        "text_en": "Academic Incubator"
+    },
+    {
+        "interface_id": null,
+        "key": "home_stat_desc_4",
+        "text": "Integrado en proyectos integradores y de tesis estudiantiles.",
+        "text_en": "Integrated into capstone projects and student thesis research."
+    },
+    {
+        "interface_id": null,
+        "key": "home_infra_badge",
+        "text": "Infraestructura",
+        "text_en": "Infrastructure"
+    },
+    {
+        "interface_id": null,
+        "key": "home_infra_title",
+        "text": "¿Cómo Funciona la Red IoT?",
+        "text_en": "How Does the IoT Network Work?"
+    },
+    {
+        "interface_id": null,
+        "key": "home_infra_desc",
+        "text": "La arquitectura de adquisición de datos del campus se divide en cuatro capas tecnológicas integradas.",
+        "text_en": "The campus data acquisition architecture is divided into four integrated technology layers."
+    },
+    {
+        "interface_id": null,
+        "key": "home_arch_title_0",
+        "text": "Sensores Físicos",
+        "text_en": "Physical Sensors"
+    },
+    {
+        "interface_id": null,
+        "key": "home_arch_desc_0",
+        "text": "Puntos terminales calibrados de medición desplegados en campo.",
+        "text_en": "Calibrated endpoint measuring stations deployed in the field."
+    },
+    {
+        "interface_id": null,
+        "key": "home_arch_title_1",
+        "text": "Red Inalámbrica",
+        "text_en": "Wireless Network"
+    },
+    {
+        "interface_id": null,
+        "key": "home_arch_desc_1",
+        "text": "Transmisión de paquetes a través de gateways LoRaWAN dedicados y Wi-Fi.",
+        "text_en": "Packet transmission through dedicated LoRaWAN gateways and Wi-Fi."
+    },
+    {
+        "interface_id": null,
+        "key": "home_arch_title_2",
+        "text": "Broker & DB",
+        "text_en": "Broker & Database"
+    },
+    {
+        "interface_id": null,
+        "key": "home_arch_desc_2",
+        "text": "Recepción centralizada mediante broker MQTT y persistencia segura en base de datos.",
+        "text_en": "Centralized reception via MQTT broker and secure database persistence."
+    },
+    {
+        "interface_id": null,
+        "key": "home_arch_title_3",
+        "text": "Portal de Gestión",
+        "text_en": "Management Portal"
+    },
+    {
+        "interface_id": null,
+        "key": "home_arch_desc_3",
+        "text": "Interfaces web responsivas y paneles de control analíticos para toma de decisiones.",
+        "text_en": "Responsive web interfaces and analytical dashboards for decision-making."
+    },
+    {
+        "interface_id": null,
+        "key": "home_news_badge",
+        "text": "Actualizaciones",
+        "text_en": "Updates"
+    },
+    {
+        "interface_id": null,
+        "key": "home_news_title",
+        "text": "Hitos e Investigación IoT",
+        "text_en": "Milestones & IoT Research"
+    },
+    {
+        "interface_id": null,
+        "key": "home_news_desc",
+        "text": "Mantente al tanto del progreso de los despliegues de hardware y las publicaciones académicas asociadas al proyecto.",
+        "text_en": "Stay up to date with hardware deployment progress and related academic publications."
+    },
+    {
+        "interface_id": null,
+        "key": "map_main_title",
+        "text": "Monitoreo por Categorías",
+        "text_en": "Category Monitoring"
+    },
+    {
+        "interface_id": null,
+        "key": "map_subtitle",
+        "text": "Visualización en tiempo real y exploración analítica de variables de hardware en los campus ULEAM.",
+        "text_en": "Real-time visualization and analytical exploration of hardware variables across ULEAM campuses."
+    },
+    {
+        "interface_id": null,
+        "key": "map_choose_category",
+        "text": "Elige una categoría de investigación",
+        "text_en": "Choose a research category"
+    },
+    {
+        "interface_id": null,
+        "key": "map_view_network_nodes",
+        "text": "Ver Nodos de Red",
+        "text_en": "View Network Nodes"
+    },
+    {
+        "interface_id": null,
+        "key": "map_breadcrumb_categories",
+        "text": "Categorías",
+        "text_en": "Categories"
+    },
+    {
+        "interface_id": null,
+        "key": "map_category_label",
+        "text": "Categoría",
+        "text_en": "Category"
+    },
+    {
+        "interface_id": null,
+        "key": "map_tab_map",
+        "text": "Mapa",
+        "text_en": "Map"
+    },
+    {
+        "interface_id": null,
+        "key": "map_tab_history",
+        "text": "Histórico",
+        "text_en": "Historical"
+    },
+    {
+        "interface_id": null,
+        "key": "map_realtime_data",
+        "text": "Datos en Tiempo Real",
+        "text_en": "Real-Time Data"
+    },
+    {
+        "interface_id": null,
+        "key": "map_select_device_title",
+        "text": "Selecciona un dispositivo para iniciar la visualización",
+        "text_en": "Select a device to start visualization"
+    },
+    {
+        "interface_id": null,
+        "key": "map_select_device_desc",
+        "text": "Elige uno de los nodos de hardware de la categoría en el selector para cargar la telemetría y gráficos históricos.",
+        "text_en": "Choose one of the hardware nodes in the selector to load telemetry and historical charts."
+    },
+    {
+        "interface_id": null,
+        "key": "news_main_title",
+        "text": "Noticias",
+        "text_en": "News"
+    },
+    {
+        "interface_id": null,
+        "key": "map_check_unit",
+        "text": "Marcar por unidad",
+        "text_en": "Check by unit"
+    },
+    {
+        "interface_id": null,
+        "key": "map_check_unit_active",
+        "text": "Marcar por unidad (Activo)",
+        "text_en": "Check by unit (Active)"
+    },
+    {
+        "interface_id": null,
+        "key": "map_active_unit",
+        "text": "Unidad activa",
+        "text_en": "Active unit"
+    },
+    {
+        "interface_id": null,
+        "key": "map_different_units",
+        "text": "Unidades de medida diferentes",
+        "text_en": "Different measurement units"
+    },
+    {
+        "interface_id": null,
+        "key": "map_click_uncheck",
+        "text": "Click para desmarcar variable",
+        "text_en": "Click to uncheck variable"
+    },
+    {
+        "interface_id": null,
+        "key": "map_click_select",
+        "text": "Click para seleccionar y comparar variable",
+        "text_en": "Click to select and compare variable"
+    },
+    {
+        "interface_id": null,
+        "key": "map_show",
+        "text": "Mostrar",
+        "text_en": "Show"
+    },
+    {
+        "interface_id": null,
+        "key": "news_btn_back",
+        "text": "Volver",
+        "text_en": "Back"
+    },
+    {
+        "interface_id": null,
+        "key": "news_author_label",
+        "text": "Investigador \/ Divulgador en IoT ULEAM",
+        "text_en": "Researcher \/ IoT ULEAM Communicator"
+    },
+    {
+        "interface_id": null,
+        "key": "news_filter_year",
+        "text": "Año",
+        "text_en": "Year"
+    },
+    {
+        "interface_id": null,
+        "key": "news_filter_sort",
+        "text": "Ordenar por",
+        "text_en": "Sort by"
+    },
+    {
+        "interface_id": null,
+        "key": "news_sort_newest",
+        "text": "Más recientes primero",
+        "text_en": "Newest first"
+    },
+    {
+        "interface_id": null,
+        "key": "news_sort_oldest",
+        "text": "Más antiguos primero",
+        "text_en": "Oldest first"
+    },
+    {
+        "interface_id": null,
+        "key": "news_sort_az",
+        "text": "Por A-Z",
+        "text_en": "By A-Z"
+    },
+    {
+        "interface_id": null,
+        "key": "news_sort_za",
+        "text": "Por Z-A",
+        "text_en": "By Z-A"
+    },
+    {
+        "interface_id": null,
+        "key": "news_empty_message",
+        "text": "No se encontraron noticias con los filtros establecidos.",
+        "text_en": "No news found with the established filters."
+    },
+    {
+        "interface_id": null,
+        "key": "news_read_more",
+        "text": "Leer más",
+        "text_en": "Read more"
+    },
+    {
+        "interface_id": null,
+        "key": "art_btn_back",
+        "text": "Volver",
+        "text_en": "Back"
+    },
+    {
+        "interface_id": null,
+        "key": "paper_badge",
+        "text": "Repositorio Institucional",
+        "text_en": "Institutional Repository"
+    },
+    {
+        "interface_id": null,
+        "key": "paper_btn_pdf",
+        "text": "Abrir Documento PDF Completo",
+        "text_en": "Open Full PDF Document"
+    },
+    {
+        "interface_id": null,
+        "key": "articles_main_title",
+        "text": "Artículos Científicos",
+        "text_en": "Scientific Articles"
+    },
+    {
+        "interface_id": null,
+        "key": "art_empty_title",
+        "text": "No se encontraron publicaciones",
+        "text_en": "No publications found"
+    },
+    {
+        "interface_id": null,
+        "key": "art_prepared_label",
+        "text": "Autores",
+        "text_en": "Authors"
+    },
+    {
+        "interface_id": null,
+        "key": "ad-main-title",
+        "text": "Acerca de IoT ULEAM",
+        "text_en": "About IoT ULEAM"
+    },
+    {
+        "interface_id": null,
+        "key": "ad-main-subtitle",
+        "text": "Plataforma de Investigación Multidisciplinaria con IoT",
+        "text_en": "Multidisciplinary Research Platform with IoT"
+    },
+    {
+        "interface_id": null,
+        "key": "ad-about-title",
+        "text": "¿De qué trata este proyecto?",
+        "text_en": "What is this project about?"
+    },
+    {
+        "interface_id": null,
+        "key": "ad-tech-title",
+        "text": "Tecnologías Utilizadas",
+        "text_en": "Technologies Used"
+    },
+    {
+        "interface_id": null,
+        "key": "ad-tech-1",
+        "text": "React",
+        "text_en": "React"
+    },
+    {
+        "interface_id": null,
+        "key": "ad-tech-2",
+        "text": "Laravel",
+        "text_en": "Laravel"
+    },
+    {
+        "interface_id": null,
+        "key": "ad-tech-3",
+        "text": "PostgreSQL",
+        "text_en": "PostgreSQL"
+    },
+    {
+        "interface_id": null,
+        "key": "ad-tech-4",
+        "text": "SCRUM",
+        "text_en": "SCRUM"
+    },
+    {
+        "interface_id": null,
+        "key": "ad-tech-5",
+        "text": "Sensores IoT",
+        "text_en": "IoT Sensors"
+    },
+    {
+        "interface_id": null,
+        "key": "ad-tech-6",
+        "text": "Gráficas ChartJS",
+        "text_en": "ChartJS Graphics"
+    },
+    {
+        "interface_id": null,
+        "key": "ad-tech-7",
+        "text": "Mapas Leaflet.js",
+        "text_en": "Leaflet.js Maps"
+    },
+    {
+        "interface_id": null,
+        "key": "ad-tech-8",
+        "text": "Configuración Modular",
+        "text_en": "Modular Configuration"
+    },
+    {
+        "interface_id": null,
+        "key": "ad-arch-title",
+        "text": "Arquitectura IoT ULEAM",
+        "text_en": "IoT ULEAM Architecture"
+    },
+    {
+        "interface_id": null,
+        "key": "ad-obj-title",
+        "text": "Objetivos del Proyecto",
+        "text_en": "Project Objectives"
+    },
+    {
+        "interface_id": null,
+        "key": "ad-obj-item1",
+        "text": "Desarrollar una plataforma web para la adquisición y análisis de datos en tiempo real.",
+        "text_en": "Develop a web platform for real-time data acquisition and analysis."
+    },
+    {
+        "interface_id": null,
+        "key": "ad-obj-item2",
+        "text": "Facilitar la investigación multidisciplinaria mediante el uso de tecnologías IoT e IA.",
+        "text_en": "Facilitate multidisciplinary research through the use of IoT and AI technologies."
+    },
+    {
+        "interface_id": null,
+        "key": "ad-obj-item3",
+        "text": "Promover la colaboración entre estudiantes, docentes e investigadores en diversas áreas del conocimiento.",
+        "text_en": "Promote collaboration among students, teachers, and researchers in various areas of knowledge."
+    },
+    {
+        "interface_id": null,
+        "key": "ad-feat-title",
+        "text": "Características Principales",
+        "text_en": "Main Features"
+    },
+    {
+        "interface_id": null,
+        "key": "ad-feat-1",
+        "text": "Integración de sensores IoT para la captura de datos ambientales.",
+        "text_en": "Integration of IoT sensors for capturing environmental data."
+    },
+    {
+        "interface_id": null,
+        "key": "ad-feat-2",
+        "text": "Presenta los datos con gráficos dinámicos y mapas interactivos.",
+        "text_en": "Presents data with dynamic charts and interactive maps."
+    },
+    {
+        "interface_id": null,
+        "key": "ad-feat-3",
+        "text": "Muestra la ubicación de los sensores con un resumen de los datos.",
+        "text_en": "Shows sensor locations with a summary of the data."
+    },
+    {
+        "interface_id": null,
+        "key": "ad-feat-4",
+        "text": "Procesamiento y almacenamiento de datos en una base de datos organizada por tiempo y ubicación.",
+        "text_en": "Data processing and storage in a database organized by time and location."
+    },
+    {
+        "interface_id": null,
+        "key": "ad-method-title",
+        "text": "Metodología de Desarrollo",
+        "text_en": "Development Methodology"
+    },
+    {
+        "interface_id": null,
+        "key": "ad-method-1",
+        "text": "Ágil (Scrum).",
+        "text_en": "Agile (Scrum)."
+    },
+    {
+        "interface_id": null,
+        "key": "ad-method-2",
+        "text": "Levantamiento de requerimientos, desarrollo, pruebas y despliegue.",
+        "text_en": "Requirements gathering, development, testing, and deployment."
+    },
+    {
+        "interface_id": null,
+        "key": "ad-method-3",
+        "text": "Ciclos iterativos con revisiones continuas",
+        "text_en": "Iterative cycles with continuous reviews"
+    },
+    {
+        "interface_id": null,
+        "key": "ad-team-title",
+        "text": "Equipo de Trabajo",
+        "text_en": "Work Team"
+    },
+    {
+        "interface_id": null,
+        "key": "ad-dev-header",
+        "text": "Estudiante a cargo del desarrollo de la plataforma",
+        "text_en": "Student in charge of platform development"
+    },
+    {
+        "interface_id": null,
+        "key": "ad-teachers-title",
+        "text": "Docentes del grupo de investigación",
+        "text_en": "Teachers from the research group"
+    },
+    {
+        "interface_id": null,
+        "key": "ad-collab-title",
+        "text": "Colaboradores externos",
+        "text_en": "External collaborators"
+    },
+    {
+        "interface_id": null,
+        "key": "ad-students-title",
+        "text": "Estudiantes",
+        "text_en": "Students"
+    },
+    {
+        "interface_id": null,
+        "key": "ad-interns-title",
+        "text": "Estudiantes de prácticas profesionales",
+        "text_en": "Internship students"
+    },
+    {
+        "interface_id": null,
+        "key": "ad-cta-title",
+        "text": "¿Quieres saber más sobre IoT ULEAM?",
+        "text_en": "Want to know more about IoT ULEAM?"
+    },
+    {
+        "interface_id": null,
+        "key": "ad-cta-btn",
+        "text": "Contáctanos",
+        "text_en": "Contact Us"
+    },
+    {
+        "interface_id": null,
+        "key": "ad-dev-name",
+        "text": "Daniel Cedeño Sornoza",
+        "text_en": "Daniel Cedeño Sornoza"
+    },
+    {
+        "interface_id": null,
+        "key": "ad-dev-email",
+        "text": "daniel.cedeno@live.uleam.edu.ec",
+        "text_en": "daniel.cedeno@live.uleam.edu.ec"
+    },
+    {
+        "interface_id": null,
+        "key": "ad-cta-badge",
+        "text": "¿Tienes preguntas o te interesa colaborar?",
+        "text_en": "Do you have questions or are you interested in collaborating?"
+    },
+    {
+        "interface_id": null,
+        "key": "ad-cta-subtext",
+        "text": "Ponte en contacto con nuestro equipo de investigación y desarrollo para conocer más sobre los nodos de monitoreo, alianzas científicas o proyectos de titulación.",
+        "text_en": "Get in touch with our research and development team to learn more about monitoring nodes, scientific alliances, or graduation projects."
+    },
+    {
+        "interface_id": null,
+        "key": "ad-dev-role",
+        "text": "Desarrollador Full Stack",
+        "text_en": "Full Stack Developer"
+    },
+    {
+        "interface_id": null,
+        "key": "ad-dev-bio",
+        "text": "Estudiante de la ULEAM.\nDesarrollador de la plataforma web. Encargado de todo el sistema backend con Laravel y la interfaz frontend con React.",
+        "text_en": "ULEAM student.\nDeveloper of the web platform. Responsible for the entire backend system with Laravel and the frontend interface with React."
+    },
+    {
+        "interface_id": null,
+        "key": "ad-lead1-name",
+        "text": "Ing. Willian Zamora Macías",
+        "text_en": "Ing. Willian Zamora Macías"
+    },
+    {
+        "interface_id": null,
+        "key": "ad-lead1-role",
+        "text": "Líder de Proyecto",
+        "text_en": "Project Lead"
+    },
+    {
+        "interface_id": null,
+        "key": "ad-lead1-email",
+        "text": "willian.zamora@uleam.edu.ec",
+        "text_en": "willian.zamora@uleam.edu.ec"
+    },
+    {
+        "interface_id": null,
+        "key": "ad-lead2-name",
+        "text": "Ing. Mike Machuca Avalos",
+        "text_en": "Eng. Mike Machuca Avalos"
+    },
+    {
+        "interface_id": null,
+        "key": "ad-lead2-role",
+        "text": "Co-Líder del Proyecto",
+        "text_en": "Project Co-Lead"
+    },
+    {
+        "interface_id": null,
+        "key": "ad-lead2-email",
+        "text": "mike.machuca@uleam.edu.ec",
+        "text_en": "mike.machuca@uleam.edu.ec"
+    },
+    {
+        "interface_id": null,
+        "key": "ad-students-count",
+        "text": "4",
+        "text_en": "4"
+    },
+    {
+        "interface_id": null,
+        "key": "ad-student1",
+        "text": "Joseline Malena Cedeño Rivera.",
+        "text_en": "Joseline Malena Cedeño Rivera."
+    },
+    {
+        "interface_id": null,
+        "key": "ad-student2",
+        "text": "Stefany Michelle Alonso Merizaldes.",
+        "text_en": "Stefany Michelle Alonzo Merizaldes."
+    },
+    {
+        "interface_id": null,
+        "key": "ad-student3",
+        "text": "Tomy Arnol Anchundia Triviño.",
+        "text_en": "Tomy Arnol Anchundia Triviño."
+    },
+    {
+        "interface_id": null,
+        "key": "ad-student4",
+        "text": "Luis Alfredo Sánchez Briones.",
+        "text_en": "Luis Alfredo Sánchez Briones."
+    },
+    {
+        "interface_id": null,
+        "key": "ad-intern1",
+        "text": "Rómulo Manuel Palacios Rivas.",
+        "text_en": "Rómulo Manuel Palacios Rivas."
+    },
+    {
+        "interface_id": null,
+        "key": "ad-intern2",
+        "text": "Antonio Adrián Zamora Villaruel.",
+        "text_en": "Anthony Adrian Zamora Villaruel."
+    },
+    {
+        "interface_id": null,
+        "key": "ad-teacher1",
+        "text": "Ing. Edison Almeida Zambrano.",
+        "text_en": "Edison Almeida Zambrano, Engineer."
+    },
+    {
+        "interface_id": null,
+        "key": "ad-teacher2",
+        "text": "Ing. Óscar González López.",
+        "text_en": "Óscar González López, Engineer."
+    },
+    {
+        "interface_id": null,
+        "key": "ad-teacher3",
+        "text": "Ing. Luis Mendoza Cuzmé.",
+        "text_en": "Luis Mendoza Cuzmé, Engineer."
+    },
+    {
+        "interface_id": null,
+        "key": "ad-teacher4",
+        "text": "Henry Neurio Mero Briones.",
+        "text_en": "Luis Jacinto Mendoza Cuzme."
+    },
+    {
+        "interface_id": null,
+        "key": "ad-teacher5",
+        "text": "",
+        "text_en": "Henry Neurio Mero Briones."
+    },
+    {
+        "interface_id": null,
+        "key": "ad-collab1",
+        "text": "Carlos Tavares Calafate.",
+        "text_en": "Carlos Tavares Calafate."
+    },
+    {
+        "interface_id": null,
+        "key": "ad-collab2",
+        "text": "Pietro Manzoni.",
+        "text_en": "Pietro Manzoni."
+    },
+    {
+        "interface_id": null,
+        "key": "ad-about-description",
+        "text": "IoT ULEAM es una plataforma desarrollada por estudiantes y docentes de la Universidad Laica Eloy Alfaro de Manabí, enfocada en la investigación multidisciplinaria mediante el uso de sensores inteligentes, redes inalámbricas y análisis de datos. Su objetivo es integrar áreas como ingeniería, salud, medio ambiente y educación a través de tecnologías IoT.",
+        "text_en": "IoT ULEAM is a platform developed by students and professors of the Universidad Laica Eloy Alfaro de Manabí, focused on multidisciplinary research through the use of smart sensors, wireless networks, and data analysis. Its goal is to integrate areas such as engineering, health, environment, and education through IoT technologies."
+    },
+    {
+        "interface_id": null,
+        "key": "contacto_hero_title",
+        "text": "Contacto",
+        "text_en": "Contact"
+    },
+    {
+        "interface_id": null,
+        "key": "contacto_correo_titulo",
+        "text": "Correo Electrónico",
+        "text_en": "Email Address"
+    },
+    {
+        "interface_id": null,
+        "key": "contacto_correo_detalle",
+        "text": "dit@uleam.edu.ec",
+        "text_en": "dit@uleam.edu.ec"
+    },
+    {
+        "interface_id": null,
+        "key": "contacto_correo_sub",
+        "text": "Consultas técnicas e investigación",
+        "text_en": "Technical inquiries and research"
+    },
+    {
+        "interface_id": null,
+        "key": "contacto_telefono_titulo",
+        "text": "Teléfono \/ Extensión",
+        "text_en": "Phone \/ Extension"
+    },
+    {
+        "interface_id": null,
+        "key": "contacto_telefono_detalle",
+        "text": "+593 (5) 2623-026",
+        "text_en": "+593 (5) 2623-026"
+    },
+    {
+        "interface_id": null,
+        "key": "contacto_telefono_sub",
+        "text": "Ext. 2400 (Soporte DIT - Telecomunicaciones)",
+        "text_en": "Ext. 2400 (DIT Support - Telecommunications)"
+    },
+    {
+        "interface_id": null,
+        "key": "contacto_ubicacion_titulo",
+        "text": "Ubicación Física",
+        "text_en": "Physical Location"
+    },
+    {
+        "interface_id": null,
+        "key": "contacto_ubicacion_detalle",
+        "text": "Av. Circunvalación, Manta - Ecuador",
+        "text_en": "Av. Circunvalación, Manta - Ecuador"
+    },
+    {
+        "interface_id": null,
+        "key": "contacto_ubicacion_sub",
+        "text": "Edificio de Innovación y Tecnología (Planta Baja)",
+        "text_en": "Innovation and Technology Building (Ground Floor)"
+    },
+    {
+        "interface_id": null,
+        "key": "contacto_social_titulo",
+        "text": "Redes Sociales y Comunidad",
+        "text_en": "Social Networks & Community"
+    },
+    {
+        "interface_id": null,
+        "key": "contacto_social_desc",
+        "text": "Sigue los canales oficiales del ecosistema de Internet de las Cosas.",
+        "text_en": "Follow the official channels of the Internet of Things ecosystem."
+    },
+    {
+        "interface_id": null,
+        "key": "contacto_success_title",
+        "text": "¡Mensaje Registrado con Éxito!",
+        "text_en": "Message Successfully Registered!"
+    },
+    {
+        "interface_id": null,
+        "key": "contacto_success_desc",
+        "text": "Hemos guardado tu requerimiento en nuestra base de datos.",
+        "text_en": "We have saved your request in our database."
+    },
+    {
+        "interface_id": null,
+        "key": "contacto_success_btn",
+        "text": "Enviar otro mensaje",
+        "text_en": "Send another message"
+    },
+    {
+        "interface_id": null,
+        "key": "contacto_form_title",
+        "text": "Formulario de contacto",
+        "text_en": "Contact Form"
+    },
+    {
+        "interface_id": null,
+        "key": "contacto_label_nombre",
+        "text": "Nombre Completo *",
+        "text_en": "Full Name *"
+    },
+    {
+        "interface_id": null,
+        "key": "contacto_label_correo",
+        "text": "Correo Electrónico *",
+        "text_en": "Email Address *"
+    },
+    {
+        "interface_id": null,
+        "key": "contacto_label_telefono",
+        "text": "Teléfono de Contacto *",
+        "text_en": "Contact Phone *"
+    },
+    {
+        "interface_id": null,
+        "key": "contacto_label_mensaje",
+        "text": "Mensaje *",
+        "text_en": "Message *"
+    },
+    {
+        "interface_id": null,
+        "key": "contacto_faq_badge",
+        "text": "Centro de Ayuda",
+        "text_en": "Help Center"
+    },
+    {
+        "interface_id": null,
+        "key": "contacto_faq_title",
+        "text": "Preguntas Frecuentes (FAQ)",
+        "text_en": "Frequently Asked Questions (FAQ)"
+    },
+    {
+        "interface_id": null,
+        "key": "contacto_faq_subtitle",
+        "text": "Resuelve de forma rápida tus inquietudes sobre el funcionamiento del portal.",
+        "text_en": "Quickly resolve your doubts about the portal operation."
+    },
+    {
+        "interface_id": null,
+        "key": "contacto_faq_q_0",
+        "text": "¿Cómo puedo solicitar acceso a las APIs de telemetría para una tesis?",
+        "text_en": "How can I request access to telemetry APIs for a thesis?"
+    },
+    {
+        "interface_id": null,
+        "key": "contacto_faq_a_0",
+        "text": "Los estudiantes y docentes de la ULEAM pueden solicitar credenciales de lectura de la API mediante un correo institucional dirigido a dit@uleam.edu.ec.",
+        "text_en": "ULEAM students and teachers can request API read credentials via an institutional email to dit@uleam.edu.ec."
+    },
+    {
+        "interface_id": null,
+        "key": "contacto_faq_q_1",
+        "text": "¿Qué tecnologías inalámbricas utilizan los nodos sensores?",
+        "text_en": "What wireless technologies do sensor nodes use?"
+    },
+    {
+        "interface_id": null,
+        "key": "contacto_faq_a_1",
+        "text": "Utilizamos una arquitectura híbrida con WiFi (protocolo MQTT) y tecnología LoRaWAN transmitiendo a gateways de grado industrial.",
+        "text_en": "We use a hybrid architecture with WiFi (MQTT protocol) and LoRaWAN technology transmitting to industrial-grade gateways."
+    },
+    {
+        "interface_id": null,
+        "key": "contacto_faq_q_2",
+        "text": "¿Es posible proponer una nueva ubicación para un nodo sensor?",
+        "text_en": "Is it possible to propose a new location for a sensor node?"
+    },
+    {
+        "interface_id": null,
+        "key": "contacto_faq_a_2",
+        "text": "¡Sí! Si tu facultad o proyecto de investigación requiere monitorizar una zona específica, puedes enviar una propuesta en la sección de contacto.",
+        "text_en": "Yes! If your faculty or research project requires monitoring a specific area, you can send a proposal in the contact section."
+    },
+    {
+        "interface_id": null,
+        "key": "contacto_faq_q_3",
+        "text": "¿Los datos recopilados son públicos?",
+        "text_en": "Is the collected data public?"
+    },
+    {
+        "interface_id": null,
+        "key": "contacto_faq_a_3",
+        "text": "Sí, todos los datos en tiempo real mostrados en el portal son de libre acceso para fines académicos y de divulgación.",
+        "text_en": "Yes, all real-time data shown in the portal is freely accessible for academic and outreach purposes."
+    },
+    {
+        "interface_id": null,
+        "key": "contacto_social_facebook",
+        "text": "https:\/\/facebook.com\/UleamEc",
+        "text_en": "https:\/\/facebook.com\/UleamEc"
+    },
+    {
+        "interface_id": null,
+        "key": "contacto_social_twitter",
+        "text": "https:\/\/www.instagram.com\/iot_uleam",
+        "text_en": "https:\/\/www.instagram.com\/iot_uleam"
+    },
+    {
+        "interface_id": null,
+        "key": "contacto_social_youtube",
+        "text": "https:\/\/youtube.com",
+        "text_en": "https:\/\/youtube.com\/"
+    },
+    {
+        "interface_id": null,
+        "key": "contacto_social_github",
+        "text": "https:\/\/github.com",
+        "text_en": "https:\/\/github.com\/"
+    },
+    {
+        "interface_id": null,
+        "key": "ticker_items",
+        "text": "[{\"id\":\"ticker-1\",\"iconIndex\":1,\"image_key\":\"ticker_img_1\"},{\"id\":\"ticker-2\",\"iconIndex\":2,\"image_key\":\"ticker_img_2\"},{\"id\":\"ticker-3\",\"iconIndex\":3,\"image_key\":\"ticker_img_3\"},{\"id\":\"ticker-4\",\"iconIndex\":4,\"image_key\":\"ticker_img_4\"},{\"id\":\"ticker-5\",\"iconIndex\":5,\"image_key\":\"ticker_img_5\"},{\"id\":\"ticker-6\",\"iconIndex\":0,\"image_key\":\"ticker_img_6\"},{\"id\":\"ticker-7\",\"iconIndex\":6,\"image_key\":\"ticker_img_7\"},{\"id\":\"ticker-8\",\"iconIndex\":7,\"image_key\":\"ticker_img_8\"},{\"id\":\"ticker-9\",\"iconIndex\":8,\"image_key\":\"ticker_img_9\"},{\"id\":\"ticker-10\",\"iconIndex\":9,\"image_key\":\"ticker_img_10\"}]",
+        "text_en": "[{\"id\":\"ticker-1\",\"iconIndex\":1,\"image_key\":\"ticker_img_1\"},{\"id\":\"ticker-2\",\"iconIndex\":2,\"image_key\":\"ticker_img_2\"},{\"id\":\"ticker-3\",\"iconIndex\": 3,\"image_key\":\"ticker_img_3\"},{\"id\":\"ticker-4\",\"iconIndex\":4,\"image_key\":\"ticker_img_4\"},{\"id\":\"ticker-5\",\"iconIndex\":5,\"image_key\":\"ticker_img_5\"}, {\"id\":\"ticker-6\",\"iconIndex\":0,\"image_key\":\"ticker_img_6\"},{\"id\":\"ticker-7\",\"iconIndex\":6,\"image_key\":\"ticker_img_7\"},{\"id\":\"ticker-8\",\"iconIndex\":7 ,\"image_key\":\"ticker_img_8\"},{\"id\":\"ticker-9\",\"iconIndex\":8,\"image_key\":\"ticker_img_9\"},{\"id\":\"ticker-10\",\"iconIndex\":9,\"image_key\":\"ticker_img_10\"}]"
+    },
+    {
+        "interface_id": null,
+        "key": "ticker_section_title",
+        "text": "TECNOLOGÍAS E INFRAESTRUCTURAS IOT",
+        "text_en": "IOT TECHNOLOGIES & INFRASTRUCTURES"
+    },
+    {
+        "interface_id": null,
+        "key": "ticker_item_ticker-1_label",
+        "text": "Gateway LoRaWAN",
+        "text_en": "LoRaWAN Gateway"
+    },
+    {
+        "interface_id": null,
+        "key": "ticker_item_ticker-2_label",
+        "text": "Base de Datos Histórica",
+        "text_en": "Historical Database"
+    },
+    {
+        "interface_id": null,
+        "key": "ticker_item_ticker-3_label",
+        "text": "Monitoreo Agrícola",
+        "text_en": "Agricultural Monitoring"
+    },
+    {
+        "interface_id": null,
+        "key": "ticker_item_ticker-4_label",
+        "text": "Nivel de Reservorios",
+        "text_en": "Reservoir Levels"
+    },
+    {
+        "interface_id": null,
+        "key": "ticker_item_ticker-5_label",
+        "text": "Eficiencia Energética",
+        "text_en": "Energy Efficiency"
+    },
+    {
+        "interface_id": null,
+        "key": "ticker_item_ticker-6_label",
+        "text": "Nodo Sensor IoT",
+        "text_en": "IoT Sensor Node"
+    },
+    {
+        "interface_id": null,
+        "key": "ticker_item_ticker-7_label",
+        "text": "Paneles de Control",
+        "text_en": "Control Dashboards"
+    },
+    {
+        "interface_id": null,
+        "key": "ticker_item_ticker-8_label",
+        "text": "Variables Térmicas",
+        "text_en": "Thermal Variables"
+    },
+    {
+        "interface_id": null,
+        "key": "ticker_item_ticker-9_label",
+        "text": "Criptografía & Seguridad",
+        "text_en": "Cryptography & Security"
+    },
+    {
+        "interface_id": null,
+        "key": "ticker_item_ticker-10_label",
+        "text": "Redes Inalámbricas",
+        "text_en": "Wireless Networks"
+    },
+    {
+        "interface_id": null,
+        "key": "ad-lead2-socials",
+        "text": "{\"main\":\"\",\"web\":\"https:\/\/scholar.google.com\/citations?user=wCGspWgAAAAJ&hl=es\",\"github\":\"\",\"facebook\":\"\",\"instagram\":\"\",\"twitter\":\"\",\"linkedin\":\"\",\"youtube\":\"\"}",
+        "text_en": "{\"main\":\"\",\"web\":\"https:\/\/scholar.google.com\/citations?user=wCGspWgAAAAJ&hl=es\",\"github\":\"\",\"facebook\":\"\",\"instagram\":\"\",\"twitter\":\"\",\"linkedin\":\"\",\"youtube\":\"\"}"
+    },
+    {
+        "interface_id": null,
+        "key": "ad-lead1-socials",
+        "text": "{\"main\":\"https:\/\/scholar.google.com\/citations?user=DU-guhEAAAAJ&hl=es\",\"web\":\"https:\/\/scholar.google.com\/citations?user=DU-guhEAAAAJ&hl=es\",\"github\":\"\",\"facebook\":\"\",\"instagram\":\"\",\"twitter\":\"\",\"linkedin\":\"\",\"youtube\":\"\"}",
+        "text_en": "{\"main\":\"https:\/\/scholar.google.com\/citations?user=DU-guhEAAAAJ&hl=es\",\"web\":\"https:\/\/scholar.google.com\/citations?user=DU-guhEAAAAJ&hl=es\",\"github\":\"\",\"facebook\":\"\",\"instagram\":\"\",\"twitter\":\"\",\"linkedin\":\"\",\"youtube\":\"\"}"
+    },
+    {
+        "interface_id": null,
+        "key": "ad-dev-socials",
+        "text": "{\"main\":\"\",\"web\":\"\",\"github\":\"\",\"facebook\":\"\",\"instagram\":\"\",\"twitter\":\"\",\"linkedin\":\"\",\"youtube\":\"\"}",
+        "text_en": "{\"main\":\"\",\"web\":\"\",\"github\":\"\",\"facebook\":\"\",\"instagram\":\"\",\"twitter\":\"\",\"linkedin\":\"\",\"youtube\":\"\"}"
+    },
+    {
+        "interface_id": null,
+        "key": "footer_brand_desc",
+        "text": "Plataforma institucional de telemetría y automatización orientada a la eficiencia energética, gestión de recursos y desarrollo académico en los campus de la ULEAM.",
+        "text_en": "Institutional telemetry and automation platform oriented towards energy efficiency, resource management and academic development on ULEAM campuses."
+    },
+    {
+        "interface_id": null,
+        "key": "footer_links_title",
+        "text": "Enlaces Rápidos",
+        "text_en": "Quick Links"
+    },
+    {
+        "interface_id": null,
+        "key": "footer_link_1",
+        "text": "Inicio",
+        "text_en": "Home"
+    },
+    {
+        "interface_id": null,
+        "key": "footer_link_2",
+        "text": "Monitoreo",
+        "text_en": "Monitoring"
+    },
+    {
+        "interface_id": null,
+        "key": "footer_link_3",
+        "text": "Noticias",
+        "text_en": "News"
+    },
+    {
+        "interface_id": null,
+        "key": "footer_link_4",
+        "text": "Artículos",
+        "text_en": "Articles"
+    },
+    {
+        "interface_id": null,
+        "key": "footer_contact_title",
+        "text": "Contáctenos",
+        "text_en": "Contact Us"
+    },
+    {
+        "interface_id": null,
+        "key": "footer_dept_label",
+        "text": "Departamento:",
+        "text_en": "Department:"
+    },
+    {
+        "interface_id": null,
+        "key": "footer_dept_value",
+        "text": "Dirección de Innovación Tecnológica & Telecomunicaciones",
+        "text_en": "Technological Innovation & Telecommunications Directorate"
+    },
+    {
+        "interface_id": null,
+        "key": "footer_location_label",
+        "text": "Ubicación:",
+        "text_en": "Location:"
+    },
+    {
+        "interface_id": null,
+        "key": "footer_location_value",
+        "text": "Av. Circunvalación, Manta - Ecuador",
+        "text_en": "Av. Circunvalación, Manta - Ecuador"
+    },
+    {
+        "interface_id": null,
+        "key": "footer_email_label",
+        "text": "Email:",
+        "text_en": "E-mail:"
+    },
+    {
+        "interface_id": null,
+        "key": "footer_email_value",
+        "text": "dit@uleam.edu.ec",
+        "text_en": "dit@uleam.edu.ec"
+    },
+    {
+        "interface_id": null,
+        "key": "footer_copyright",
+        "text": "Universidad Laica Eloy Alfaro de Manabí © 2026 - Todos los derechos reservados",
+        "text_en": "Universidad Laica Eloy Alfaro de Manabí © 2026 - All rights reserved"
+    },
+    {
+        "interface_id": null,
+        "key": "footer_system_ver",
+        "text": "Sistema de Telemetría Distribuida - Campus Inteligente v2.4.1",
+        "text_en": "Distributed Telemetry System - Smart Campus v2.4.1"
+    },
+    {
+        "interface_id": null,
+        "key": "visibility_home_about",
+        "text": "visible",
+        "text_en": "visible"
+    },
+    {
+        "interface_id": null,
+        "key": "ad-teacher6",
+        "text": "",
+        "text_en": ""
+    },
+    {
+        "interface_id": null,
+        "key": "ad-teachers-count",
+        "text": "4",
+        "text_en": "4"
+    },
+    {
+        "interface_id": null,
+        "key": "ad-collab3",
+        "text": "",
+        "text_en": ""
+    },
+    {
+        "interface_id": null,
+        "key": "ad-collabs-count",
+        "text": "2",
+        "text_en": "2"
+    },
+    {
+        "interface_id": null,
+        "key": "ad-collab3-socials",
+        "text": "",
+        "text_en": ""
+    },
+    {
+        "interface_id": null,
+        "key": "ad-collab4",
+        "text": "",
+        "text_en": ""
+    },
+    {
+        "interface_id": null,
+        "key": "ad-teacher7",
+        "text": "Nuevo docente 7",
+        "text_en": "Nuevo docente 7"
+    },
+    {
+        "interface_id": null,
+        "key": "ad-collab5",
+        "text": "",
+        "text_en": ""
+    },
+    {
+        "interface_id": null,
+        "key": "ad-collab4-socials",
+        "text": "",
+        "text_en": ""
+    },
+    {
+        "interface_id": null,
+        "key": "ad-devs-count",
+        "text": "3",
+        "text_en": "3"
+    },
+    {
+        "interface_id": null,
+        "key": "ad-dev2-name",
+        "text": "Lucas Zambrano Gabriele",
+        "text_en": "Lucas Zambrano Gabriele"
+    },
+    {
+        "interface_id": null,
+        "key": "ad-dev2-socials",
+        "text": "{\"main\":\"\",\"web\":\"\",\"github\":\"\",\"facebook\":\"\",\"instagram\":\"\",\"twitter\":\"\",\"linkedin\":\"\",\"youtube\":\"\"}",
+        "text_en": "{\"main\":\"\",\"web\":\"\",\"github\":\"\",\"facebook\":\"\",\"instagram\":\"\",\"twitter\":\"\",\"linkedin\":\"\",\"youtube\":\"\"}"
+    },
+    {
+        "interface_id": null,
+        "key": "ad-dev3-name",
+        "text": "Ing. Erick Toala Intriago",
+        "text_en": "Erick Toala Intriago, Engineer"
+    },
+    {
+        "interface_id": null,
+        "key": "ad-dev3-socials",
+        "text": "",
+        "text_en": ""
+    },
+    {
+        "interface_id": null,
+        "key": "ad-collab5-socials",
+        "text": "",
+        "text_en": ""
+    },
+    {
+        "interface_id": null,
+        "key": "ad-intern3",
+        "text": "",
+        "text_en": ""
+    },
+    {
+        "interface_id": null,
+        "key": "ad-intern3-socials",
+        "text": "",
+        "text_en": ""
+    },
+    {
+        "interface_id": null,
+        "key": "ad-interns-count",
+        "text": "2",
+        "text_en": "2"
+    },
+    {
+        "interface_id": null,
+        "key": "ad-dev2-role",
+        "text": "Desarrollador Full Stack",
+        "text_en": "Full Stack Developer"
+    },
+    {
+        "interface_id": null,
+        "key": "ad-dev2-email",
+        "text": "gabriele.lucas@live.uleam.edu.ec",
+        "text_en": "gabriele.lucas@live.uleam.edu.ec"
+    },
+    {
+        "interface_id": null,
+        "key": "ad-dev2-bio",
+        "text": "Estudiante de la ULEAM.\nDesarrollador de la plataforma web. Encargado de todo el sistema backend con Laravel y la interfaz frontend con React.",
+        "text_en": "ULEAM student.\nDeveloper of the web platform. Responsible for the entire backend system with Laravel and the frontend interface with React."
+    },
+    {
+        "interface_id": null,
+        "key": "ad-dev3-role",
+        "text": "Desarrollador Full Stack",
+        "text_en": "Full Stack Developer"
+    },
+    {
+        "interface_id": null,
+        "key": "ad-dev3-email",
+        "text": "erick.toala@live.uleam.edu.ec",
+        "text_en": "erick.toala@live.uleam.edu.ec"
+    },
+    {
+        "interface_id": null,
+        "key": "ad-dev3-bio",
+        "text": "Estudiante graduado de la Universidad Laica Eloy Alfaro de Manabí.\nDesarrollador de la plataforma web. version 1.",
+        "text_en": "Graduate student from the Universidad Laica Eloy Alfaro de Manabí.\nDeveloper of the web platform. Version 1."
+    },
+    {
+        "interface_id": null,
+        "key": "ad-collab1-socials",
+        "text": "{\"main\":\"\",\"web\":\"https:\/\/grc.webs.upv.es\/members\/calafate\/\",\"github\":\"\",\"facebook\":\"\",\"instagram\":\"\",\"twitter\":\"\",\"linkedin\":\"\",\"youtube\":\"\"}",
+        "text_en": "{\"main\":\"\",\"web\":\"https:\/\/grc.webs.upv.es\/members\/calafate\/\",\"github\":\"\",\"facebook\":\"\",\"instagram\":\"\",\"twitter\":\"\",\"linkedin\":\"\",\"youtube\":\"\"}"
+    },
+    {
+        "interface_id": null,
+        "key": "contacto_social_facebook_hide",
+        "text": "0",
+        "text_en": "0"
+    },
+    {
+        "interface_id": null,
+        "key": "contacto_social_twitter_hide",
+        "text": "0",
+        "text_en": "0"
+    },
+    {
+        "interface_id": null,
+        "key": "contacto_social_youtube_hide",
+        "text": "1",
+        "text_en": "1"
+    },
+    {
+        "interface_id": null,
+        "key": "contacto_social_github_hide",
+        "text": "1",
+        "text_en": "1"
+    },
+    {
+        "interface_id": null,
+        "key": "footer_social_facebook_hide",
+        "text": "0",
+        "text_en": "0"
+    },
+    {
+        "interface_id": null,
+        "key": "footer_social_twitter_hide",
+        "text": "0",
+        "text_en": "0"
+    },
+    {
+        "interface_id": null,
+        "key": "footer_social_youtube_hide",
+        "text": "1",
+        "text_en": "1"
+    },
+    {
+        "interface_id": null,
+        "key": "footer_social_github_hide",
+        "text": "1",
+        "text_en": "1"
+    },
+    {
+        "interface_id": null,
+        "key": "footer_address_val",
+        "text": "Av. Circunvalación Vía a San Mateo",
+        "text_en": "Av. Circunvalación Vía a San Mateo"
+    },
+    {
+        "interface_id": null,
+        "key": "footer_social_title",
+        "text": "Síguenos",
+        "text_en": "follow us"
+    },
+    {
+        "interface_id": null,
+        "key": "ad-teacher6-socials",
+        "text": "",
+        "text_en": ""
+    },
+    {
+        "interface_id": null,
+        "key": "ad-teacher1-socials",
+        "text": "{\"main\":\" https:\/\/scholar.google.com\/citations?hl=es&user=27q6t-wAAAAJ\",\"web\":\"\",\"github\":\"\",\"facebook\":\"\",\"instagram\":\"\",\"twitter\":\"\",\"linkedin\":\"\",\"youtube\":\"\"}",
+        "text_en": "{\"main\":\" https:\/\/scholar.google.com\/citations?hl=es&user=27q6t-wAAAAJ\",\"web\":\"\",\"github\":\"\",\"facebook\":\"\",\"instagram\":\"\",\"twitter\":\"\",\"linkedin\":\"\",\"youtube\":\"\"}"
+    },
+    {
+        "interface_id": null,
+        "key": "global_social_facebook_hide",
+        "text": "0",
+        "text_en": "0"
+    },
+    {
+        "interface_id": null,
+        "key": "global_social_twitter_hide",
+        "text": "0",
+        "text_en": "0"
+    },
+    {
+        "interface_id": null,
+        "key": "global_social_youtube_hide",
+        "text": "0",
+        "text_en": "0"
+    },
+    {
+        "interface_id": null,
+        "key": "global_social_github_hide",
+        "text": "0",
+        "text_en": "0"
+    },
+    {
+        "interface_id": null,
+        "key": "ad-collab2-socials",
+        "text": "{\"main\":\"\",\"web\":\"https:\/\/scholar.google.com\/citations?user=LO6uvfoAAAAJ&hl=es\",\"github\":\"\",\"facebook\":\"\",\"instagram\":\"\",\"twitter\":\"\",\"linkedin\":\"\",\"youtube\":\"\"}",
+        "text_en": "{\"main\":\"\",\"web\":\"https:\/\/scholar.google.com\/citations?user=LO6uvfoAAAAJ&hl=es\",\"github\":\"\",\"facebook\":\"\",\"instagram\":\"\",\"twitter\":\"\",\"linkedin\":\"\",\"youtube\":\"\"}"
+    },
+    {
+        "interface_id": null,
+        "key": "visibility_home_contest",
+        "text": "visible",
+        "text_en": "visible."
+    },
+    {
+        "interface_id": null,
+        "key": "home_contest_title",
+        "text": "Concurso Nacional de IoT - IEEE ULEAM",
+        "text_en": "National IoT Competition - IEEE ULEAM"
+    },
+    {
+        "interface_id": null,
+        "key": "home_contest_desc",
+        "text": "Participa en el Concurso de Internet de las Cosas (IoT) organizado por IEEE y ULEAM. \nRegistra tu equipo, presenta proyectos de innovación tecnológica y compite con soluciones inteligentes.",
+        "text_en": "Participate in the Internet of Things (IoT) Contest organized by IEEE and ULEAM. \nRegister your team, present technology innovation projects, and compete with smart solutions."
+    },
+    {
+        "interface_id": null,
+        "key": "home_contest_btn",
+        "text": "Ir a Inscripciones del Concurso",
+        "text_en": "Go to Contest Entries"
+    },
+    {
+        "interface_id": null,
+        "key": "home_contest_badge",
+        "text": "CONCURSO NACIONAL IOT",
+        "text_en": "Competition\/ national"
+    },
+    {
+        "interface_id": null,
+        "key": "home_contest_desc2",
+        "text": "Obtén reconocimiento académico, mentores especializados y la oportunidad de implementar tus prototipos en el campus universitario.\nEntra a la experiencia IoT: conoce las bases, elige tu nodo de impacto, conecta tu equipo y compite a nivel nacional.",
+        "text_en": "Gain academic recognition, specialized mentors, and the opportunity to implement your prototypes on campus.\nEnter the IoT experience: know the basics, choose your impact node, connect your team and compete nationally."
+    },
+    {
+        "interface_id": null,
+        "key": "ad-leads-count",
+        "text": "3",
+        "text_en": "3"
+    },
+    {
+        "interface_id": null,
+        "key": "ad-lead3-name",
+        "text": "Ing. Roberth Moreira Centeno",
+        "text_en": "Ing. Roberth Moreira Centeno"
+    },
+    {
+        "interface_id": null,
+        "key": "ad-lead3-socials",
+        "text": "{\"main\":\"\",\"web\":\"https:\/\/dialnet.unirioja.es\/servlet\/autor?codigo=7028345\",\"github\":\"\",\"facebook\":\"\",\"instagram\":\"\",\"twitter\":\"\",\"linkedin\":\"\",\"youtube\":\"\"}",
+        "text_en": "{\"main\":\"\",\"web\":\"https:\/\/dialnet.unirioja.es\/servlet\/autor?codigo=7028345\",\"github\":\"\",\"facebook\":\"\",\"instagram\":\"\",\"twitter\":\"\",\"linkedin\":\"\",\"youtube\":\"\"}"
+    },
+    {
+        "interface_id": null,
+        "key": "ad-lead3-role",
+        "text": "Tutor de Investigación IoT",
+        "text_en": "IoT Research Tutor"
+    },
+    {
+        "interface_id": null,
+        "key": "ad-lead3-email",
+        "text": "roberth.moreira@uleam.edu.ec",
+        "text_en": "roberth.moreira@uleam.edu.ec"
+    },
+    {
+        "interface_id": null,
+        "key": "ad-teacher3-socials",
+        "text": "{\"main\":\"https:\/\/dialnet.unirioja.es\/servlet\/autor?codigo=5622694\",\"web\":\"\",\"github\":\"\",\"facebook\":\"\",\"instagram\":\"\",\"twitter\":\"\",\"linkedin\":\"\",\"youtube\":\"\"}",
+        "text_en": "{\"main\":\"https:\/\/dialnet.unirioja.es\/servlet\/autor?codigo=5622694\",\"web\":\"\",\"github\":\"\",\"facebook\":\"\",\"instagram\":\"\",\"twitter\":\"\",\"linkedin\":\"\",\"youtube\":\"\"}"
+    },
+    {
+        "interface_id": null,
+        "key": "ad-teacher2-socials",
+        "text": "{\"main\":\"https:\/\/scholar.google.com\/citations?hl=es&user=x-2vI1oAAAAJ\",\"web\":\"\",\"github\":\"\",\"facebook\":\"\",\"instagram\":\"\",\"twitter\":\"\",\"linkedin\":\"\",\"youtube\":\"\"}",
+        "text_en": "{\"main\":\"https:\/\/scholar.google.com\/citations?hl=es&user=x-2vI1oAAAAJ\",\"web\":\"\",\"github\":\"\",\"facebook\":\"\",\"instagram\":\"\",\"twitter\":\"\",\"linkedin\":\"\",\"youtube\":\"\"}"
+    },
+    {
+        "interface_id": null,
+        "key": "ad-teacher4-socials",
+        "text": "{\"main\":\"https:\/\/scholar.google.com\/citations?hl=es&user=R8QpvVUAAAAJ\",\"web\":\"\",\"github\":\"\",\"facebook\":\"\",\"instagram\":\"\",\"twitter\":\"\",\"linkedin\":\"\",\"youtube\":\"\"}",
+        "text_en": "{\"main\":\"https:\/\/scholar.google.com\/citations?hl=es&user=R8QpvVUAAAAJ\",\"web\":\"\",\"github\":\"\",\"facebook\":\"\",\"instagram\":\"\",\"twitter\":\"\",\"linkedin\":\"\",\"youtube\":\"\"}"
+    },
+    {
+        "interface_id": null,
+        "key": "ad-teacher5-socials",
+        "text": "",
+        "text_en": ""
+    },
+    {
+        "interface_id": null,
+        "key": "ad-teacher4-bio",
+        "text": "Profesor de Redes, Electrónica y Ciencias Exactas, Universidad Laica Eloy Alfaro de Manabi.",
+        "text_en": "Professor of Networks, Electronics and Exact Sciences, Eloy Alfaro Secular University of Manabi."
+    },
+    {
+        "interface_id": null,
+        "key": "ad-teacher4-role",
+        "text": "henry.mero@uleam.edu.ec",
+        "text_en": "henry.mero@uleam.edu.ec"
+    },
+    {
+        "interface_id": null,
+        "key": "ad-teacher1-role",
+        "text": "edison.almeida@uleam.edu.ec",
+        "text_en": "edison.almeida@uleam.edu.ec"
+    },
+    {
+        "interface_id": null,
+        "key": "ad-teacher1-bio",
+        "text": "Profesor de Aplicaciones de Sistemas Operativos, Universidad Laica Eloy Alfaro de Manabí.",
+        "text_en": "Professor of Operating Systems Applications, Laica Eloy Alfaro University of Manabí."
+    },
+    {
+        "interface_id": null,
+        "key": "ad-teacher2-role",
+        "text": "oscar.gonzalez@uleam.edu.ec",
+        "text_en": "oscar.gonzalez@uleam.edu.ec"
+    },
+    {
+        "interface_id": null,
+        "key": "ad-teacher2-bio",
+        "text": "Profesor de Inteligencia Artificial, Universidad Laica Eloy Alfaro de Manabí.",
+        "text_en": "Professor of Artificial Intelligence, Laica Eloy Alfaro University of Manabí."
+    },
+    {
+        "interface_id": null,
+        "key": "ad-teacher3-role",
+        "text": "luis.mendoza@uleam.edu.ec",
+        "text_en": "luis.mendoza@uleam.edu.ec"
+    },
+    {
+        "interface_id": null,
+        "key": "ad-teacher3-bio",
+        "text": "Profesor de Sistemas Eléctricos\/ Electronicos, Universidad Laica Eloy Alfaro de Manabí.",
+        "text_en": "Professor of Electrical\/Electronic Systems, Laica Eloy Alfaro University of Manabí."
+    },
+    {
+        "interface_id": null,
+        "key": "ad-collab1-bio",
+        "text": "Catedrático de Ingeniería Informática en la Universidad Politécnica de Valencia (UPV), España.",
+        "text_en": "Professor of Computer Engineering at the Polytechnic University of Valencia (UPV), Spain."
+    },
+    {
+        "interface_id": null,
+        "key": "ad-collab2-bio",
+        "text": "Catedrático de Ingeniería Informática en la Universidad Politécnica de Valencia (UPV), España.",
+        "text_en": "Professor of Computer Engineering at the Polytechnic University of Valencia (UPV), Spain."
+    },
+    {
+        "interface_id": null,
+        "key": "home_sections_layout",
+        "text": "[{\"id\":\"home_about\",\"type\":\"builtin_about\"},{\"id\":\"home_contest\",\"type\":\"builtin_contest\"},{\"id\":\"home_infra\",\"type\":\"builtin_infra\"},{\"id\":\"custom_1797997740682\",\"type\":\"custom_video\"}]",
+        "text_en": "[{\"id\":\"home_about\",\"type\":\"builtin_about\"},{\"id\":\"home_contest\",\"type\":\"builtin_contest\"},{\"id\":\"home_infra\",\"type\":\"builtin_infra\"},{\"id\":\"custom_1797997740682\",\"type\":\"custom_video\"}]"
+    },
+    {
+        "interface_id": null,
+        "key": "home_contest_extra_paragraphs",
+        "text": "[\"home_contest_p_1797994231838\"]",
+        "text_en": "[\"home_contest_p_1797994231838\"]"
+    },
+    {
+        "interface_id": null,
+        "key": "home_contest_p_1797985135180",
+        "text": "Dragon Ball Z es una serie de anime japonesa de 291 episodios (1989–1996), creada por Akira Toriyama y producida por Toei Animation, que adapta los últimos capítulos del manga Dragon Ball siguiendo la etapa adulta de Son Goku y el crecimiento de Gohan frente a amenazas de escala cósmica.",
+        "text_en": "Dragon Ball Z is a Japanese anime series of 291 episodes (1989–1996), created by Akira Toriyama and produced by Toei Animation, which adapts the final chapters of the Dragon Ball manga, following Son Goku's adult life and Gohan's growth in the face of threats on a cosmic scale."
+    },
+    {
+        "interface_id": null,
+        "key": "home_contest_p_1797985387459",
+        "text": "prueba",
+        "text_en": "testing"
+    },
+    {
+        "interface_id": null,
+        "key": "home_contest_p_1797987416928",
+        "text": "Nuevo párrafo descriptivo para  probar alerta.",
+        "text_en": "New descriptive paragraph to test alert."
+    },
+    {
+        "interface_id": null,
+        "key": "home_about_extra_bullets",
+        "text": "[]",
+        "text_en": "Li"
+    },
+    {
+        "interface_id": null,
+        "key": "home_about_extra_paragraphs",
+        "text": "[]",
+        "text_en": "[]"
+    },
+    {
+        "interface_id": null,
+        "key": "home_infra_extra_cards",
+        "text": "[]",
+        "text_en": "[]"
+    },
+    {
+        "interface_id": null,
+        "key": "ad-leads-order",
+        "text": "[1,3,2]",
+        "text_en": "[1,3,2]"
+    },
+    {
+        "interface_id": null,
+        "key": "ad-devs-order",
+        "text": "[2,1,3]",
+        "text_en": "[2,1,3]"
+    },
+    {
+        "interface_id": null,
+        "key": "ad-students-order",
+        "text": "[2,1,3,4]",
+        "text_en": "[2,1,3,4]"
+    },
+    {
+        "interface_id": null,
+        "key": "ad-collabs-order",
+        "text": "[2,1]",
+        "text_en": "[2]=1"
+    },
+    {
+        "interface_id": null,
+        "key": "visibility_custom_1797996988091",
+        "text": "hidden",
+        "text_en": "hidden"
+    }
+]

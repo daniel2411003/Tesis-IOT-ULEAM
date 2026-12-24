@@ -1,0 +1,305 @@
+/* ── Estilos del Footer Público ULEAM IoT ── */
+
+.portal-footer {
+  background-color: #262626;
+  color: #ffffff;
+  padding: 3rem 3rem 0 3rem;
+  font-family: 'Montserrat', sans-serif;
+  border-top: 1px solid #333333;
+}
+
+.footer-container {
+  max-width: 1350px;
+  margin: 0 auto 3rem auto;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: flex-start;
+  gap: 2.5rem;
+}
+
+/* Columna 1: Logo Institucional */
+.footer-brand-col {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.footer-logo-img {
+  height: 65px;
+  width: auto;
+  object-fit: contain;
+  filter: brightness(1) invert(0);
+}
+
+/* Columna 2: Contacta */
+.footer-contact-col {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  gap: 0.6rem;
+}
+
+.footer-col-title-red {
+  color: #e52320 !important;
+  font-size: 1.45rem;
+  font-weight: 700;
+  margin: 0 0 0.8rem 0;
+  letter-spacing: -0.01em;
+}
+
+.footer-address-text {
+  font-size: 0.95rem;
+  color: #ffffff;
+  margin: 0;
+  font-weight: 400;
+}
+
+.footer-email-row {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 0.35rem;
+  font-size: 0.95rem;
+  color: #ffffff;
+  margin-top: 0.2rem;
+}
+
+.footer-email-row a {
+  color: #ffffff;
+  text-decoration: underline;
+  word-break: break-all;
+}
+
+.footer-email-row a:hover {
+  color: #ff6b6b;
+}
+
+/* Columna 3: Síguenos (Anclado a la derecha en escritorio, contenido alineado a la izquierda) */
+.footer-social-col {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-self: end;
+  text-align: left;
+  gap: 0.6rem;
+}
+
+.footer-social-boxes {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 12px;
+}
+
+.social-box {
+  width: 44px;
+  height: 44px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff !important;
+  text-decoration: none;
+  transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+.social-box:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.1);
+}
+
+.facebook-box {
+  background-color: #3b5998;
+}
+
+.twitter-box {
+  background-color: #000000;
+  border: 1px solid #333333;
+}
+
+.youtube-box {
+  background-color: #e52320;
+}
+
+.github-box {
+  background-color: #24292e;
+}
+
+.btn-edit-social-footer {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px dashed rgba(255, 255, 255, 0.3);
+  color: #ffffff;
+  width: 32px;
+  height: 32px;
+  border-radius: 6px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 6px;
+  transition: background 0.2s;
+}
+
+.btn-edit-social-footer:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* ── BOTÓN FLOTANTE ESTÁTICO "VOLVER ARRIBA" ── */
+.floating-scroll-top-btn {
+  position: fixed;
+  bottom: 2.2rem;
+  right: 2.2rem;
+  z-index: 9999;
+  background: #383838;
+  border: 1.5px solid #555555;
+  color: #ffffff;
+  width: 44px;
+  height: 44px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.45);
+  transition: all 0.25s ease;
+  animation: fadeInFab 0.25s ease forwards;
+}
+
+.floating-scroll-top-btn:hover {
+  background: #1f1f1f;
+  border-color: #ffffff;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.6);
+}
+
+@keyframes fadeInFab {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Sub-Footer Inferior */
+.footer-bottom-bar {
+  background-color: #141414;
+  margin: 0 -3rem;
+  padding: 1.2rem 3rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  border-top: 1px solid #1a1a1a;
+}
+
+.footer-bottom-bar p {
+  font-size: 0.88rem;
+  color: #ffffff;
+  margin: 0;
+  text-align: center;
+  line-height: 1.5;
+}
+
+.footer-bottom-bar p a {
+  color: #888888;
+  text-decoration: underline;
+}
+
+.footer-bottom-bar p a:hover {
+  color: #ffffff;
+}
+
+/* Responsive - Pantallas Pequeñas y Móviles (Cada sección en una línea propia) */
+@media (max-width: 900px) {
+  .portal-footer {
+    padding: 1.75rem 1.25rem 0 1.25rem;
+  }
+
+  .footer-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 1.75rem;
+    margin-bottom: 1.75rem;
+  }
+
+  .footer-brand-col {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 0.25rem;
+  }
+
+  .footer-logo-img {
+    height: 48px;
+  }
+
+  .footer-contact-col {
+    width: 100%;
+    max-width: 100%;
+    align-items: center;
+    text-align: center;
+  }
+
+  .footer-social-col {
+    width: 100%;
+    max-width: 100%;
+    align-items: center;
+    text-align: center;
+  }
+
+  .footer-col-title-red {
+    font-size: 1.15rem;
+    margin-bottom: 0.35rem;
+  }
+
+  .footer-address-text {
+    font-size: 0.85rem;
+    line-height: 1.4;
+    color: #cbd5e1;
+    text-align: center;
+  }
+
+  .footer-email-row {
+    font-size: 0.85rem;
+    margin-top: 0.25rem;
+    justify-content: center;
+  }
+
+  .footer-social-boxes {
+    gap: 10px;
+    justify-content: center;
+  }
+
+  .social-box {
+    width: 38px;
+    height: 38px;
+    border-radius: 6px;
+  }
+
+  .social-box svg {
+    width: 19px;
+    height: 19px;
+  }
+
+  .footer-bottom-bar {
+    margin: 0 -1.25rem;
+    padding: 0.85rem 1.25rem;
+  }
+
+  .footer-bottom-bar p {
+    font-size: 0.76rem;
+  }
+
+  .floating-scroll-top-btn {
+    bottom: 1.25rem;
+    right: 1.25rem;
+    width: 38px;
+    height: 38px;
+  }
+}

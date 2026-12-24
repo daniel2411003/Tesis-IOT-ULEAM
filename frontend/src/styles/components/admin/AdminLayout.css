@@ -1,0 +1,686 @@
+/* AdminLayout Styles */
+.admin-layout-container {
+  display: flex;
+  min-height: 100vh;
+  width: 100%;
+  max-width: 100vw;
+  background-color: #ffffff;
+  overflow-x: clip;
+  position: relative;
+}
+
+.admin-main-content {
+  flex: 1;
+  min-width: 0;
+  max-width: calc(100vw - 260px);
+  padding: 70px 12px 16px 12px;
+  margin-left: 260px;
+  transition: margin-left 0.35s cubic-bezier(0.16, 1, 0.3, 1), max-width 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+  box-sizing: border-box;
+  overflow-x: clip;
+}
+
+/* FIXED TOP HEADER */
+.admin-top-header {
+  position: fixed;
+  top: 0;
+  right: 0;
+  left: 260px;
+  height: 70px;
+  background-color: #ffffff;
+  z-index: 2000;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 30px;
+  transition: left 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* MODIFICADORES CUANDO EL SIDEBAR ESTÁ OCULTO / COLAPSADO EN ESCRITORIO */
+.admin-layout-container.sidebar-collapsed .admin-sidebar {
+  transform: translateX(-100%) !important;
+}
+
+.admin-layout-container.sidebar-collapsed .admin-top-header {
+  left: 0 !important;
+}
+
+.admin-layout-container.sidebar-collapsed .admin-main-content {
+  margin-left: 0 !important;
+  max-width: 100vw !important;
+}
+
+/* PESTAÑA NEGRA FLOTANTE PEGADA AL BORDE IZQUIERDO CUANDO EL PANEL LATERAL ESTÁ COLAPSADO */
+.sidebar-collapsed-dark-tab {
+  position: fixed;
+  top: 14px;
+  left: 0;
+  z-index: 2001;
+  background-color: #262626;
+  border: 1.5px solid rgba(255, 255, 255, 0.2);
+  border-left: none;
+  color: #ffffff;
+  width: 44px;
+  height: 42px;
+  border-radius: 0 8px 8px 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 4px 0 14px rgba(0, 0, 0, 0.35);
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.sidebar-collapsed-dark-tab:hover {
+  background-color: #b91c1c;
+  border-color: #b91c1c;
+  width: 48px;
+  box-shadow: 6px 0 18px rgba(185, 28, 28, 0.45);
+}
+
+@media (max-width: 768px) {
+  .sidebar-collapsed-dark-tab {
+    display: none !important;
+  }
+}
+
+.admin-top-header::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 30px;
+  right: 30px;
+  height: 1px;
+  background-color: #e5e7eb;
+}
+
+@media (max-width: 768px) {
+  .admin-top-header {
+    display: none !important;
+  }
+
+  .admin-main-content {
+    margin-left: 0 !important;
+    max-width: 100vw !important;
+    width: 100% !important;
+    padding: 0.5rem 0.4rem !important;
+    padding-top: 85px !important;
+    box-sizing: border-box !important;
+  }
+}
+
+/* ── TÍTULO DE PÁGINA (lado izquierdo) ── */
+.admin-navbar-title {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: #262626;
+  margin: 0;
+}
+
+.admin-header-title-container {
+  overflow: hidden;
+  position: relative;
+  white-space: nowrap;
+  max-width: 380px;
+  display: flex;
+  align-items: center;
+}
+
+@media (min-width: 1024px) {
+  .admin-header-title-container {
+    max-width: 480px;
+  }
+}
+
+.admin-header-title-container.is-overflowing {
+  mask-image: linear-gradient(90deg, transparent 0%, #000 12px, #000 calc(100% - 16px), transparent 100%);
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 12px, #000 calc(100% - 16px), transparent 100%);
+}
+
+.admin-header-title-text {
+  display: inline-block;
+  white-space: nowrap;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: #262626;
+  letter-spacing: -0.02em;
+  will-change: transform;
+}
+
+.admin-header-title-container.is-overflowing .admin-header-title-text {
+  animation: smoothTitleMarquee 9s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite alternate;
+}
+
+.admin-header-title-container.is-overflowing:hover .admin-header-title-text {
+  animation-play-state: paused;
+}
+
+@keyframes smoothTitleMarquee {
+  0%, 18% {
+    transform: translateX(0);
+  }
+  82%, 100% {
+    transform: translateX(var(--scroll-dist, 0px));
+  }
+}
+
+/* ── CONTENEDOR DERECHO (idioma + usuario) ── */
+.admin-header-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+/* ── SELECTOR DE IDIOMA (dropdown estilo Navbar) ── */
+.admin-lang-selector {
+  position: relative;
+}
+
+/* Botón principal: globo + abreviatura + chevron */
+.admin-lang-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 6px 12px;
+  border-radius: 8px;
+  border: 1.5px solid #e2e8f0;
+  background: #f8fafc;
+  color: #374151;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  font-size: 0.82rem;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  transition: border-color 0.2s, background 0.2s, color 0.2s;
+  white-space: nowrap;
+}
+
+.admin-lang-btn:hover,
+.admin-lang-btn.active {
+  border-color: #cbd5e1;
+  background: #f8fafc;
+  color: #262626;
+}
+
+/* Dropdown contenedor */
+.admin-lang-dropdown {
+  position: absolute;
+  top: calc(100% + 6px);
+  right: 0;
+  background: #ffffff;
+  border: 1.5px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 4px;
+  min-width: 72px;
+  box-shadow: 0 8px 24px rgba(15, 44, 89, 0.12);
+  z-index: 300;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  animation: adminLangDropIn 0.15s ease-out;
+}
+
+@keyframes adminLangDropIn {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Cada opción del dropdown */
+.admin-lang-dropdown-item {
+  width: 100%;
+  padding: 6px 10px;
+  border: none;
+  background: transparent;
+  border-radius: 6px;
+  font-family: 'Outfit', system-ui, sans-serif;
+  font-weight: 700;
+  font-size: 0.8rem;
+  color: #475569;
+  text-align: left;
+  cursor: pointer;
+  letter-spacing: 0.05em;
+  transition: background 0.15s, color 0.15s, padding-left 0.18s;
+}
+
+.admin-lang-dropdown-item:hover {
+  background: #eff6ff;
+  color: #2563eb;
+  padding-left: 14px;
+}
+
+
+.user-profile-badge {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: #f9fafb;
+  padding: 5px 12px;
+  border-radius: 9999px;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+  transition: all 0.2s;
+  cursor: default;
+}
+
+.user-profile-badge:hover {
+  background-color: #f3f4f6;
+  border-color: #d1d5db;
+}
+
+.user-profile-text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  text-align: right;
+  line-height: 1.25;
+}
+
+.user-name-detail {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #1f2937;
+}
+
+.user-role-label {
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: #6b7280;
+  text-transform: uppercase;
+  letter-spacing: 0.025em;
+}
+
+.user-avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: #262626;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  font-size: 0.875rem;
+  box-shadow: 0 2px 4px rgba(38, 38, 38, 0.2);
+  flex-shrink: 0;
+}
+
+/* ==========================================================================
+   ULEAM CORPORATE ADMIN CONTROLS DESIGN SYSTEM (UNIFIED GLOBALLY)
+   ========================================================================== */
+
+/* 1. Primary Action Buttons (Registrar, Crear, Agregar) */
+.orange-btn-primary,
+.btn-primary-action,
+.btn-add-node,
+.cat-btn-add,
+.ubi-btn-add,
+.met-btn-add,
+.sen-btn-add,
+.usr-btn-add,
+.btn-add-user,
+.rol-btn-add,
+.btn-add-role,
+.news-btn-add,
+.art-btn-add,
+.int-btn-add,
+.btn-add-interface {
+  background: #262626 !important;
+  color: #ffffff !important;
+  font-family: 'Montserrat', sans-serif !important;
+  font-weight: 800 !important;
+  font-size: 0.9rem !important;
+  padding: 0 1.5rem !important;
+  height: 42px !important;
+  border: none !important;
+  border-radius: 12px !important;
+  cursor: pointer !important;
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1) !important;
+  box-shadow: 0 8px 20px rgba(38, 38, 38, 0.22) !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  flex-shrink: 0 !important;
+  text-decoration: none !important;
+}
+
+.orange-btn-primary:hover,
+.btn-primary-action:hover,
+.btn-add-node:hover,
+.cat-btn-add:hover,
+.ubi-btn-add:hover,
+.met-btn-add:hover,
+.sen-btn-add:hover,
+.usr-btn-add:hover,
+.btn-add-user:hover,
+.rol-btn-add:hover,
+.btn-add-role:hover,
+.news-btn-add:hover,
+.art-btn-add:hover,
+.int-btn-add:hover,
+.btn-add-interface:hover {
+  background: #FF0000 !important;
+  color: #ffffff !important;
+  transform: translateY(-2px) !important;
+  box-shadow: 0 12px 25px rgba(255, 0, 0, 0.28) !important;
+}
+
+/* 2. Unified Search Box (Lupa) */
+.nodos-search-box-wrapper,
+.search-box-wrapper,
+.ubi-search-wrapper,
+.met-search-wrapper {
+  position: relative !important;
+  display: flex !important;
+  align-items: center !important;
+  flex: 1 !important;
+  min-width: 220px !important;
+}
+
+.nodos-search-icon,
+.search-box-icon,
+.ubi-search-icon,
+.met-search-icon,
+.search-icon {
+  position: absolute !important;
+  left: 1.1rem !important;
+  top: 50% !important;
+  transform: translateY(-50%) !important;
+  color: #4A4A49 !important;
+  pointer-events: none !important;
+  transition: all 0.22s ease !important;
+}
+
+.nodos-search-input,
+.search-box-input,
+.ubi-search-input,
+.met-search-input,
+.search-input-field {
+  width: 100% !important;
+  height: 42px !important;
+  background: #ffffff !important;
+  border: 1.5px solid #cbd5e1 !important;
+  border-radius: 12px !important;
+  padding: 0 1.25rem 0 2.75rem !important;
+  color: #262626 !important;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 0.875rem !important;
+  font-weight: 600 !important;
+  outline: none !important;
+  transition: all 0.22s ease !important;
+  box-shadow: none !important;
+}
+
+.nodos-search-box-wrapper:focus-within .nodos-search-input,
+.search-box-wrapper:focus-within .search-box-input,
+.ubi-search-wrapper:focus-within .ubi-search-input,
+.met-search-wrapper:focus-within .met-search-input,
+.nodos-search-input:focus,
+.search-box-input:focus,
+.ubi-search-input:focus,
+.met-search-input:focus,
+.search-input-field:focus {
+  border-color: #262626 !important;
+  background-color: #ffffff !important;
+  box-shadow: 0 4px 16px rgba(38, 38, 38, 0.1) !important;
+}
+
+.nodos-search-box-wrapper:focus-within .nodos-search-icon,
+.search-box-wrapper:focus-within .search-box-icon,
+.ubi-search-wrapper:focus-within .ubi-search-icon,
+.met-search-wrapper:focus-within .met-search-icon,
+.search-box-wrapper:focus-within .search-icon {
+  color: #262626 !important;
+  transform: translateY(-50%) scale(1.1) !important;
+}
+
+/* 3. Filter Dropdown Button */
+.pub-news-unified-filter-btn {
+  height: 42px !important;
+  background: #ffffff !important;
+  border: 1.5px solid #cbd5e1 !important;
+  border-radius: 12px !important;
+  padding: 0 1rem !important;
+  color: #4A4A49 !important;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 0.85rem !important;
+  font-weight: 700 !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 10px !important;
+  cursor: pointer !important;
+  transition: all 0.22s ease !important;
+  box-shadow: none !important;
+}
+
+.pub-news-unified-filter-btn svg {
+  color: #4A4A49 !important;
+}
+
+.pub-news-unified-filter-btn:hover,
+.pub-news-unified-filter-btn.open,
+.pub-news-unified-filter-btn.active-filter {
+  border: 1.5px solid #4A4A49 !important;
+  background-color: #ffffff !important;
+  color: #4A4A49 !important;
+  box-shadow: 0 4px 12px rgba(74, 74, 73, 0.12) !important;
+}
+
+.pub-news-unified-filter-btn:hover svg,
+.pub-news-unified-filter-btn.open svg,
+.pub-news-unified-filter-btn.active-filter svg {
+  color: #4A4A49 !important;
+}
+
+/* 4. Edit Actions Button (Gris Institucional ULEAM para Noticias/Artículos, Verde para el resto) */
+.news-btn-edit,
+.art-btn-edit {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 5px !important;
+  color: #ffffff !important;
+  font-family: 'Montserrat', sans-serif !important;
+  font-weight: 800 !important;
+  font-size: 0.78rem !important;
+  background: #4A4A49 !important;
+  border: 1.5px solid #4A4A49 !important;
+  padding: 5px 14px !important;
+  border-radius: 0 !important;
+  cursor: pointer !important;
+  transition: all 0.22s ease !important;
+}
+
+.news-btn-edit:hover,
+.art-btn-edit:hover {
+  background: #262626 !important;
+  color: #ffffff !important;
+  border-color: #262626 !important;
+  transform: translateY(-1px) !important;
+  box-shadow: 0 4px 10px rgba(38, 38, 38, 0.25) !important;
+}
+
+.btn-action-edit,
+.met-btn-edit,
+.sen-btn-edit,
+.ubi-btn-edit,
+.usr-btn-edit,
+.rol-btn-edit,
+.table-btn-edit {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 5px !important;
+  color: #94C11F !important;
+  font-family: 'Montserrat', sans-serif !important;
+  font-weight: 800 !important;
+  font-size: 0.78rem !important;
+  background: rgba(148, 193, 31, 0.08) !important;
+  border: 1.5px solid #94C11F !important;
+  padding: 5px 14px !important;
+  border-radius: 8px !important;
+  cursor: pointer !important;
+  transition: all 0.22s ease !important;
+}
+
+.btn-action-edit:hover,
+.met-btn-edit:hover,
+.sen-btn-edit:hover,
+.ubi-btn-edit:hover,
+.usr-btn-edit:hover,
+.rol-btn-edit:hover,
+.table-btn-edit:hover {
+  background: #94C11F !important;
+  color: #ffffff !important;
+  border-color: #94C11F !important;
+  transform: translateY(-1px) !important;
+  box-shadow: 0 4px 10px rgba(148, 193, 31, 0.25) !important;
+}
+
+/* Delete Action Buttons (Rojo Oscuro ULEAM) */
+.news-btn-delete,
+.art-btn-delete {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 5px !important;
+  color: #ffffff !important;
+  font-family: 'Montserrat', sans-serif !important;
+  font-weight: 800 !important;
+  font-size: 0.78rem !important;
+  background: #b91c1c !important;
+  border: 1.5px solid #b91c1c !important;
+  padding: 5px 14px !important;
+  border-radius: 0 !important;
+  cursor: pointer !important;
+  transition: all 0.22s ease !important;
+}
+
+.news-btn-delete:hover,
+.art-btn-delete:hover {
+  background: #991b1b !important;
+  color: #ffffff !important;
+  border-color: #991b1b !important;
+  transform: translateY(-1px) !important;
+  box-shadow: 0 4px 10px rgba(185, 28, 28, 0.25) !important;
+}
+
+.table-btn-delete,
+.usr-btn-delete,
+.rol-btn-delete,
+.sen-btn-delete,
+.met-btn-delete,
+.ubi-btn-delete {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 5px !important;
+  color: #ef4444 !important;
+  font-family: 'Montserrat', sans-serif !important;
+  font-weight: 800 !important;
+  font-size: 0.78rem !important;
+  background: #ffffff !important;
+  border: 1.5px solid #ef4444 !important;
+  padding: 5px 14px !important;
+  border-radius: 8px !important;
+  cursor: pointer !important;
+  transition: all 0.22s ease !important;
+}
+
+.table-btn-delete:hover,
+.usr-btn-delete:hover,
+.rol-btn-delete:hover,
+.sen-btn-delete:hover,
+.met-btn-delete:hover,
+.ubi-btn-delete:hover {
+  background: #ef4444 !important;
+  color: #ffffff !important;
+  border-color: #ef4444 !important;
+  transform: translateY(-1px) !important;
+  box-shadow: 0 4px 10px rgba(239, 68, 68, 0.2) !important;
+}
+
+/* Categorias only: square border radius */
+.cat-btn-edit {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 5px !important;
+  color: #94C11F !important;
+  font-family: 'Montserrat', sans-serif !important;
+  font-weight: 800 !important;
+  font-size: 0.78rem !important;
+  background: rgba(148, 193, 31, 0.08) !important;
+  border: 1.5px solid #94C11F !important;
+  padding: 5px 14px !important;
+  border-radius: 0px !important;
+  cursor: pointer !important;
+  transition: all 0.22s ease !important;
+}
+
+.cat-btn-edit:hover {
+  background: #94C11F !important;
+  color: #ffffff !important;
+  border-color: #94C11F !important;
+  transform: translateY(-1px) !important;
+  box-shadow: 0 4px 10px rgba(148, 193, 31, 0.25) !important;
+}
+
+/* 5. Secondary Action / Back Buttons */
+.ubi-btn-back,
+.sen-btn-back,
+.met-btn-back,
+.usr-btn-back,
+.rol-btn-back,
+.news-btn-back,
+.art-btn-back {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 7px !important;
+  background: #ffffff !important;
+  color: #4A4A49 !important;
+  font-family: 'Montserrat', sans-serif !important;
+  font-weight: 800 !important;
+  font-size: 0.875rem !important;
+  padding: 0 1.5rem !important;
+  height: 42px !important;
+  border: 1.5px solid #cbd5e1 !important;
+  border-radius: 12px !important;
+  cursor: pointer !important;
+  transition: all 0.22s ease !important;
+}
+
+.ubi-btn-back:hover,
+.sen-btn-back:hover,
+.met-btn-back:hover,
+.usr-btn-back:hover,
+.rol-btn-back:hover,
+.news-btn-back:hover,
+.art-btn-back:hover {
+  background: #4A4A49 !important;
+  border-color: #4A4A49 !important;
+  color: #ffffff !important;
+  box-shadow: 0 6px 16px rgba(74, 74, 73, 0.2) !important;
+  transform: translateY(-2px) !important;
+}
+
+/* 6. Universal Modal Overlay Z-Index (Header bar is z-index 2000) */
+.user-modal-overlay,
+.modal-overlay,
+.modal-overlay-user,
+.role-modal-overlay,
+.interface-modal-overlay,
+.node-modal-overlay,
+.met-modal-overlay,
+.sen-modal-overlay,
+.ubi-modal-overlay,
+.news-modal-overlay,
+.art-modal-overlay,
+.modal-backdrop,
+.swal2-container {
+  z-index: 9999 !important;
+}

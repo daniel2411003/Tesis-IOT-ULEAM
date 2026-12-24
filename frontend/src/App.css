@@ -1,0 +1,29 @@
+/* Reseteo global para eliminar márgenes por defecto de Vite/React */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body, html {
+  width: 100%;
+  overflow-x: clip; /* Evita que aparezca una barra de desplazamiento horizontal innecesaria */
+}
+
+.main-content-wrapper {
+  padding-top: 85px;
+  transition: padding-top 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+body.navbar-hidden-active .main-content-wrapper {
+  padding-top: 0 !important;
+}
+
+@media (max-width: 768px) {
+  .main-content-wrapper {
+    padding-top: 75px;
+  }
+  body.navbar-hidden-active .main-content-wrapper {
+    padding-top: 0 !important;
+  }
+}
