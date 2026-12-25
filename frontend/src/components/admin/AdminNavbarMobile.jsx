@@ -1,4 +1,5 @@
 import React, { useState, useRef, useEffect } from 'react';
+import { API_BASE_URL } from '../../config/api';
 import { useNavigate, useLocation } from 'react-router-dom';
 import logoImagen from '../../assets/LOGO.png';
 import { useLanguage } from '../../context/LanguageContext';
@@ -134,8 +135,24 @@ const AdminNavbarMobile = ({
           onClick={() => setProfileOpen(prev => !prev)}
           aria-label="Menú de perfil"
         >
-          <div className="mobile-avatar-circle" style={{ background: rolColor, backgroundColor: rolColor }}>
-            {nombreMostrar.charAt(0).toUpperCase()}
+          <div className="mobile-avatar-circle" style={{ background: rolColor, backgroundColor: rolColor, overflow: 'hidden' }}>
+            {(() => {
+              let avatarPath = dbUser?.avatar;
+              if (!avatarPath) {
+                try {
+                  avatarPath = JSON.parse(localStorage.getItem('iot_sesion_activa') || '{}')?.avatar;
+                } catch (_) {}
+              }
+              if (avatarPath) {
+                const src = avatarPath.startsWith('http')
+                  ? avatarPath
+                  : `${API_BASE_URL.replace(/\/api\/?$/, '')}${avatarPath}`;
+                return <img src={src} alt={nombreMostrar} style={{ width: '100%', height: '100%', objectFit: 'cover' }} />;
+              }
+              const parts = (nombreMostrar || '').trim().split(/\s+/).filter(Boolean);
+              if (parts.length >= 2) return (parts[0].charAt(0) + parts[1].charAt(0)).toUpperCase();
+              return parts[0] ? parts[0].charAt(0).toUpperCase() : 'A';
+            })()}
           </div>
           <ChevronDownIcon />
         </button>
