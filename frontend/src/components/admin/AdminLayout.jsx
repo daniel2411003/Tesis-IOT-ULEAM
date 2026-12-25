@@ -769,7 +769,11 @@ const AdminLayout = () => {
                     style={{ width: '100%', height: '100%', objectFit: 'cover' }}
                   />
                 ) : (
-                  nombreMostrar.charAt(0).toUpperCase()
+                  (() => {
+                    const parts = (nombreMostrar || '').trim().split(/\s+/).filter(Boolean);
+                    if (parts.length >= 2) return (parts[0].charAt(0) + parts[1].charAt(0)).toUpperCase();
+                    return parts[0] ? parts[0].charAt(0).toUpperCase() : 'A';
+                  })()
                 )}
               </div>
             </div>
